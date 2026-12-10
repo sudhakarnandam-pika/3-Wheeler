@@ -12,18 +12,18 @@
       --border: #E5E0D8;
       --text: #1F1E1D;
       --text-muted: #6B665F;
-      --accent-claude: #D97757;
-      --accent-claude-soft: rgba(217, 119, 87, 0.12);
       --accent-ev: #0F766E;
       --accent-ev-soft: rgba(15, 118, 110, 0.10);
       --accent-ice: #B45309;
       --accent-ice-soft: rgba(180, 83, 9, 0.10);
       --accent-blue: #1D4ED8;
       --accent-blue-soft: rgba(29, 78, 216, 0.10);
-      --accent-purple: #6D28D9;
-      --accent-purple-soft: rgba(109, 40, 217, 0.10);
+      --accent-purple: #D97757;
+      --accent-purple-soft: rgba(217, 119, 87, 0.12);
+      --accent-rose: #f43f5e;
+      --accent-rose-soft: rgba(244, 63, 94, 0.14);
       --radius: 14px;
-      --shadow: 0 4px 20px rgba(31, 30, 29, 0.05);
+      --shadow: 0 4px 20px rgba(31, 30, 29, 0.06);
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -32,11 +32,11 @@
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
       background: radial-gradient(circle at top right, #F2ECE1 0%, var(--bg) 50%);
       color: var(--text);
-      line-height: 1.65;
+      line-height: 1.6;
       -webkit-font-smoothing: antialiased;
     }
 
-    a { color: #B85A3A; text-decoration: none; font-weight: 500; }
+    a { color: #B85A3A; text-decoration: none; }
     a:hover { text-decoration: underline; }
 
     .navbar {
@@ -64,18 +64,17 @@
       display: flex;
       align-items: center;
       gap: 0.55rem;
-      color: var(--text);
     }
     .brand-dot {
       width: 10px;
       height: 10px;
       border-radius: 50%;
-      background: var(--accent-claude);
-      box-shadow: 0 0 10px rgba(217, 119, 87, 0.45);
+      background: var(--accent-blue);
+      box-shadow: 0 0 12px var(--accent-blue);
     }
     .nav-links {
       display: flex;
-      gap: 0.4rem;
+      gap: 0.5rem;
       flex-wrap: wrap;
       font-size: 0.82rem;
     }
@@ -83,12 +82,11 @@
       color: var(--text-muted);
       padding: 0.28rem 0.55rem;
       border-radius: 6px;
-      font-weight: 500;
       transition: all 0.2s;
     }
     .nav-links a:hover {
       color: var(--text);
-      background: rgba(31, 30, 29, 0.06);
+      background: #EAE5DC;
       text-decoration: none;
     }
 
@@ -109,21 +107,17 @@
       font-weight: 600;
       text-transform: uppercase;
       letter-spacing: 0.08em;
-      color: #A84A2C;
-      background: var(--accent-claude-soft);
-      padding: 0.28rem 0.78rem;
+      color: var(--accent-blue);
+      background: var(--accent-blue-soft);
+      padding: 0.25rem 0.75rem;
       border-radius: 999px;
-      margin-bottom: 0.9rem;
+      margin-bottom: 0.85rem;
     }
-    h1, h2 {
-      font-family: Georgia, "Times New Roman", serif;
-      font-weight: 600;
-      color: var(--text);
-    }
+    h1, h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 600; }
     h1 {
-      font-size: clamp(1.9rem, 3.5vw, 2.75rem);
+      font-size: clamp(1.85rem, 3.5vw, 2.75rem);
       line-height: 1.18;
-      letter-spacing: -0.025em;
+      letter-spacing: -0.03em;
       margin-bottom: 0.8rem;
     }
     .hero-sub {
@@ -146,12 +140,11 @@
       box-shadow: var(--shadow);
     }
     .kpi-label {
-      font-size: 0.75rem;
+      font-size: 0.76rem;
       text-transform: uppercase;
       letter-spacing: 0.06em;
       color: var(--text-muted);
       margin-bottom: 0.35rem;
-      font-weight: 600;
     }
     .kpi-value {
       font-size: 1.6rem;
@@ -159,29 +152,28 @@
       letter-spacing: -0.02em;
       margin-bottom: 0.25rem;
     }
-    .kpi-sub { font-size: 0.83rem; color: var(--text-muted); }
+    .kpi-sub { font-size: 0.82rem; color: var(--text-muted); }
     .ev-text { color: var(--accent-ev); }
     .ice-text { color: var(--accent-ice); }
     .blue-text { color: var(--accent-blue); }
     .purple-text { color: var(--accent-purple); }
-    .claude-text { color: #B85A3A; }
 
     section {
       margin-top: 2.8rem;
-      scroll-margin-top: 72px;
+      scroll-margin-top: 70px;
     }
     h2 {
-      font-size: 1.5rem;
+      font-size: 1.48rem;
       letter-spacing: -0.02em;
       margin-bottom: 0.45rem;
     }
     .section-desc {
       color: var(--text-muted);
-      font-size: 0.95rem;
+      font-size: 0.94rem;
       margin-bottom: 1.2rem;
       max-width: 920px;
     }
-    h3 { font-size: 1.06rem; margin-bottom: 0.55rem; color: var(--text); }
+    h3 { font-size: 1.08rem; margin-bottom: 0.55rem; }
 
     .grid-2 {
       display: grid;
@@ -217,7 +209,7 @@
       display: inline-block;
       font-size: 0.72rem;
       font-weight: 600;
-      padding: 0.2rem 0.58rem;
+      padding: 0.18rem 0.55rem;
       border-radius: 999px;
       text-transform: uppercase;
       letter-spacing: 0.04em;
@@ -226,7 +218,7 @@
     .badge-ice { background: var(--accent-ice-soft); color: var(--accent-ice); }
     .badge-blue { background: var(--accent-blue-soft); color: var(--accent-blue); }
     .badge-purple { background: var(--accent-purple-soft); color: var(--accent-purple); }
-    .badge-claude { background: var(--accent-claude-soft); color: #A84A2C; }
+    .badge-rose { background: var(--accent-rose-soft); color: var(--accent-rose); }
 
     .bar-row { margin-bottom: 0.85rem; }
     .bar-head {
@@ -253,7 +245,7 @@
     }
     .btn-group { display: flex; flex-wrap: wrap; gap: 0.45rem; }
     .btn {
-      background: var(--bg-card);
+      background: var(--bg-card-alt);
       color: var(--text-muted);
       border: 1px solid var(--border);
       padding: 0.45rem 0.85rem;
@@ -265,13 +257,12 @@
     }
     .btn:hover { color: var(--text); border-color: #C9C1B4; }
     .btn.active {
-      background: var(--accent-claude-soft);
+      background: var(--accent-blue-soft);
       color: #A84A2C;
-      border-color: var(--accent-claude);
-      font-weight: 600;
+      border-color: var(--accent-blue);
     }
     .search-input {
-      background: var(--bg-card);
+      background: var(--bg-card-alt);
       border: 1px solid var(--border);
       color: var(--text);
       padding: 0.45rem 0.85rem;
@@ -286,7 +277,6 @@
       border: 1px solid var(--border);
       border-radius: var(--radius);
       background: var(--bg-card);
-      box-shadow: var(--shadow);
     }
     table {
       width: 100%;
@@ -303,7 +293,7 @@
       background: var(--bg-card-alt);
       color: var(--text-muted);
       font-weight: 600;
-      font-size: 0.76rem;
+      font-size: 0.77rem;
       text-transform: uppercase;
       letter-spacing: 0.05em;
       white-space: nowrap;
@@ -326,7 +316,7 @@
       content: "•";
       position: absolute;
       left: 0;
-      color: var(--accent-claude);
+      color: var(--accent-blue);
       font-weight: 700;
     }
 
@@ -338,9 +328,13 @@
       font-size: 0.9rem;
       margin-top: 1rem;
     }
-    .callout-claude {
-      border-left-color: var(--accent-claude);
-      background: var(--accent-claude-soft);
+    .callout-blue {
+      border-left-color: var(--accent-blue);
+      background: var(--accent-blue-soft);
+    }
+    .callout-ice {
+      border-left-color: var(--accent-ice);
+      background: var(--accent-ice-soft);
     }
 
     .tab-panel { display: none; }
@@ -355,7 +349,7 @@
     }
     input[type="range"] {
       width: 100%;
-      accent-color: var(--accent-claude);
+      accent-color: var(--accent-ev);
       cursor: pointer;
     }
 
@@ -416,7 +410,7 @@
         </div>
         <div class="kpi-card">
           <div class="kpi-label">India e-CV Market by 2035</div>
-          <div class="kpi-value claude-text">USD 50.51B</div>
+          <div class="kpi-value purple-text">USD 50.51B</div>
           <div class="kpi-sub">Up from USD 8.18B (2026) at 21.74% CAGR; LCVs lead at 52% (<a href="https://www.imarcgroup.com/india-electric-commercial-vehicles-market" target="_blank">IMARC</a>)</div>
         </div>
         <div class="kpi-card">
@@ -427,10 +421,11 @@
       </div>
     </header>
 
+    <!-- 1. MARKET LEADERS -->
     <section id="leaders">
       <h2>1. Market Leaders: EV vs. ICE Powertrains</h2>
       <p class="section-desc">
-        Unlike 3-wheelers (~61–64% EV), 4-wheeler mini-trucks and light pickups remain ~95% ICE-dominated in 2026, with Diesel/CNG holding strongholds in 1.2T–2.0T intercity haulage while EVs are inflecting rapidly (+155% YoY) in urban intracity logistics.
+        Unlike 3-wheelers (where EVs already hold ~61–64% share), 4-wheeler mini-trucks and light pickups remain ~95% ICE-dominated in 2026, with Diesel/CNG holding strongholds in 1.2T–2.0T intercity haulage while EVs are inflecting rapidly (+155% YoY) in urban intracity logistics.
       </p>
 
       <div class="grid-3">
@@ -439,10 +434,21 @@
             <h3>Mini-Trucks (&lt;2T GVW)</h3>
             <span class="badge badge-ice">SIAM 9M FY26</span>
           </div>
-          <div class="bar-row"><div class="bar-head"><span>Tata Motors (Ace Gold / Pro / EV)</span><strong>52%</strong></div><div class="bar-track"><div class="bar-fill" style="width:52%; background:var(--accent-ice);"></div></div></div>
-          <div class="bar-row"><div class="bar-head"><span>Maruti Suzuki (Super Carry)</span><strong>24%</strong></div><div class="bar-track"><div class="bar-fill" style="width:24%; background:#D97706;"></div></div></div>
-          <div class="bar-row"><div class="bar-head"><span>Mahindra (Jeeto / Supro / Zeo)</span><strong>23%</strong></div><div class="bar-track"><div class="bar-fill" style="width:23%; background:#F59E0B;"></div></div></div>
-          <p class="kpi-sub" style="margin-top:0.75rem;">Source: <a href="https://auto.economictimes.indiatimes.com/news/commercial-vehicle/small-commercial-vehicles-surge-in-demand-as-pick-ups-experience-double-digit-growth/126666529" target="_blank">SIAM / ET Auto</a>. Mini-trucks recorded 117,571 units in 9M FY26.</p>
+          <div class="bar-row">
+            <div class="bar-head"><span>Tata Motors (Ace Gold / Pro / EV)</span><strong>52%</strong></div>
+            <div class="bar-track"><div class="bar-fill" style="width:52%; background:var(--accent-ice);"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-head"><span>Maruti Suzuki (Super Carry)</span><strong>24%</strong></div>
+            <div class="bar-track"><div class="bar-fill" style="width:24%; background:#fbbf24;"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-head"><span>Mahindra (Jeeto / Supro / Zeo)</span><strong>23%</strong></div>
+            <div class="bar-track"><div class="bar-fill" style="width:23%; background:#d97706;"></div></div>
+          </div>
+          <p class="kpi-sub" style="margin-top:0.75rem;">
+            Source: <a href="https://auto.economictimes.indiatimes.com/news/commercial-vehicle/small-commercial-vehicles-surge-in-demand-as-pick-ups-experience-double-digit-growth/126666529" target="_blank">SIAM / ET Auto</a>. Mini-trucks recorded 117,571 units in 9M FY26.
+          </p>
         </div>
 
         <div class="card">
@@ -450,10 +456,21 @@
             <h3>Light Pickups (2–3.5T GVW)</h3>
             <span class="badge badge-ice">SIAM 9M FY26</span>
           </div>
-          <div class="bar-row"><div class="bar-head"><span>Mahindra (Bolero Maxx / Veero)</span><strong>60%</strong></div><div class="bar-track"><div class="bar-fill" style="width:60%; background:var(--accent-ice);"></div></div></div>
-          <div class="bar-row"><div class="bar-head"><span>Ashok Leyland (Dost+ / Bada Dost)</span><strong>20%</strong></div><div class="bar-track"><div class="bar-fill" style="width:20%; background:#D97706;"></div></div></div>
-          <div class="bar-row"><div class="bar-head"><span>Tata Motors (Intra / Yodha)</span><strong>18%</strong></div><div class="bar-track"><div class="bar-fill" style="width:18%; background:#F59E0B;"></div></div></div>
-          <p class="kpi-sub" style="margin-top:0.75rem;">Pickups grew +10% YoY to 252,222 units in 9M FY26, boosted by the CV GST cut from 28% to 18% (<a href="https://auto.economictimes.indiatimes.com/news/commercial-vehicle/small-commercial-vehicles-surge-in-demand-as-pick-ups-experience-double-digit-growth/126666529" target="_blank">ET Auto</a>).</p>
+          <div class="bar-row">
+            <div class="bar-head"><span>Mahindra (Bolero Maxx / Veero)</span><strong>60%</strong></div>
+            <div class="bar-track"><div class="bar-fill" style="width:60%; background:var(--accent-ice);"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-head"><span>Ashok Leyland (Dost+ / Bada Dost)</span><strong>20%</strong></div>
+            <div class="bar-track"><div class="bar-fill" style="width:20%; background:#fbbf24;"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-head"><span>Tata Motors (Intra / Yodha)</span><strong>18%</strong></div>
+            <div class="bar-track"><div class="bar-fill" style="width:18%; background:#d97706;"></div></div>
+          </div>
+          <p class="kpi-sub" style="margin-top:0.75rem;">
+            Pickups grew +10% YoY to 252,222 units in 9M FY26, boosted by the CV GST cut from 28% to 18% (<a href="https://auto.economictimes.indiatimes.com/news/commercial-vehicle/small-commercial-vehicles-surge-in-demand-as-pick-ups-experience-double-digit-growth/126666529" target="_blank">ET Auto</a>).
+          </p>
         </div>
 
         <div class="card">
@@ -461,19 +478,35 @@
             <h3>Electric CV / e-SCV Leaders</h3>
             <span class="badge badge-ev">Jan–Aug 2026</span>
           </div>
-          <div class="bar-row"><div class="bar-head"><span>Tata Motors (Ace EV / Pro / Intra)</span><strong>33%</strong></div><div class="bar-track"><div class="bar-fill" style="width:33%; background:var(--accent-ev);"></div></div></div>
-          <div class="bar-row"><div class="bar-head"><span>Euler Motors (Storm / Turbo EV)</span><strong>20%</strong></div><div class="bar-track"><div class="bar-fill" style="width:20%; background:#14B8A6;"></div></div></div>
-          <div class="bar-row"><div class="bar-head"><span>Mahindra LMM (Zeo) &amp; Switch (IeV)</span><strong>#3 &amp; #4</strong></div><div class="bar-track"><div class="bar-fill" style="width:18%; background:#2DD4BF;"></div></div></div>
-          <p class="kpi-sub" style="margin-top:0.75rem;">Euler surged from 4% to 20% share YoY; Nov 2026 e-CV retail hit 4,066 units led by Tata (1,433), Euler (961), Mahindra (463) (<a href="https://www.team-bhp.com/news/india-ev-penetration-crosses-10-cy2026-grows-50-yoy" target="_blank">Team-BHP / FADA</a>).</p>
+          <div class="bar-row">
+            <div class="bar-head"><span>Tata Motors (Ace EV / Pro / Intra)</span><strong>33%</strong></div>
+            <div class="bar-track"><div class="bar-fill" style="width:33%; background:var(--accent-ev);"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-head"><span>Euler Motors (Storm / Turbo EV)</span><strong>20%</strong></div>
+            <div class="bar-track"><div class="bar-fill" style="width:20%; background:#14B8A6;"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-head"><span>Mahindra LMM (Zeo) &amp; Switch (IeV)</span><strong>#3 &amp; #4</strong></div>
+            <div class="bar-track"><div class="bar-fill" style="width:18%; background:#059669;"></div></div>
+          </div>
+          <p class="kpi-sub" style="margin-top:0.75rem;">
+            Euler surged from 4% to 20% share YoY; Nov 2026 e-CV retail hit 4,066 units led by Tata (1,433), Euler (961), Mahindra (463) (<a href="https://www.team-bhp.com/news/india-ev-penetration-crosses-10-cy2026-grows-50-yoy" target="_blank">Team-BHP / FADA</a>).
+          </p>
         </div>
       </div>
     </section>
 
+    <!-- 2. BEST-SELLING MODELS -->
     <section id="specs">
       <h2>2. Best-Selling 4W Cargo Models &amp; Specifications</h2>
+      <p class="section-desc">
+        Comparison of flagship 4-wheeler mini-trucks (&lt;2T GVW) and light pickups (2–3.5T GVW) across Electric, Diesel, CNG, and Petrol powertrains.
+      </p>
+
       <div class="controls">
         <div class="btn-group" id="modelFilterBtns">
-          <button class="btn active" data-filter="all">All Models (13)</button>
+          <button class="btn active" data-filter="all">All Models (12)</button>
           <button class="btn" data-filter="ev">Electric (EV)</button>
           <button class="btn" data-filter="ice">ICE (Diesel / CNG / Petrol)</button>
           <button class="btn" data-filter="mini">Mini-Truck (&lt;2T GVW)</button>
@@ -497,45 +530,203 @@
             </tr>
           </thead>
           <tbody>
-            <tr data-fuel="ev" data-class="mini"><td><strong><a href="https://trucks.cardekho.com/en/trucks/tata/ace-pro-ev" target="_blank">Tata Ace Pro EV</a></strong></td><td><span class="badge badge-ev">EV · Mini</span></td><td>₹6.89 Lakh</td><td>750 kg</td><td>155 km (14.4 kWh)</td><td>29 kW PMSM</td><td>60 km/h</td><td>Lowest entry price for a 4W OEM EV; ₹0.7/km energy cost</td></tr>
-            <tr data-fuel="ev" data-class="mini"><td><strong><a href="https://trucks.cardekho.com/en/trucks/mahindra/zeo" target="_blank">Mahindra Zeo</a></strong></td><td><span class="badge badge-ev">EV · Mini</span></td><td>₹7.96–₹8.56 Lakh</td><td>650–765 kg</td><td>135–160 km (18.4/21.3 kWh)</td><td>114 Nm</td><td>60 km/h</td><td>300V+ liquid-cooled LFP, 32% gradeability, optional ADAS &amp; DMS</td></tr>
-            <tr data-fuel="ev" data-class="pickup"><td><strong><a href="https://trucks.cardekho.com/en/trucks/tata/ace-pro-ev" target="_blank">Euler Turbo EV 1000</a></strong></td><td><span class="badge badge-ev">EV · Pickup</span></td><td>₹6.00–₹8.35 Lakh</td><td>1,000 kg</td><td>~150–200 km cert.</td><td>15–30 kW</td><td>65–70 km/h</td><td>1-tonne payload under ₹8.5L; CCS fast charge (50 km in 15 min)</td></tr>
-            <tr data-fuel="ev" data-class="pickup"><td><strong><a href="https://trucks.cardekho.com/en/compare/switch-mobility-iev-3-and-tata-ace-ev-1000" target="_blank">Tata Ace EV 1000</a></strong></td><td><span class="badge badge-ev">EV · Pickup</span></td><td>₹10.20–₹11.30 Lakh</td><td>1,000 kg</td><td>161 km (21.3 kWh)</td><td>130 Nm</td><td>60 km/h</td><td>7-yr/1.75L km battery warranty; Fleet Edge telematics</td></tr>
-            <tr data-fuel="ev" data-class="pickup"><td><strong><a href="https://trucks.tractorjunction.com/en/euler-truck/storm-ev-t-1250" target="_blank">Euler Storm EV T1250 / T1500</a></strong></td><td><span class="badge badge-ev">EV · Pickup</span></td><td>₹8.99–₹9.50 Lakh</td><td>1,250–1,500 kg</td><td>140–210 km</td><td>140 Nm</td><td>70 km/h</td><td>4mm armoured chassis, 8-leaf suspension, Night Vision Assist</td></tr>
-            <tr data-fuel="ev" data-class="pickup"><td><strong><a href="https://cavalo.in/euler-trucks/storm-ev-longrange-200" target="_blank">Euler Storm EV LR200</a></strong></td><td><span class="badge badge-ev">EV · Pickup</span></td><td>₹12.90 Lakh</td><td>1,250 kg</td><td>200+ km real-world</td><td>140 Nm</td><td>70 km/h</td><td>10-ft 330 cu.ft deck, ADAS collision alerts, 100 km in 15-min charge</td></tr>
-            <tr data-fuel="ev" data-class="pickup"><td><strong><a href="https://trucks.cardekho.com/en/compare/switch-mobility-iev-3-and-tata-ace-ev-1000" target="_blank">Switch Mobility IeV3</a></strong></td><td><span class="badge badge-ev">EV · Pickup</span></td><td>₹12.32 Lakh</td><td>1,250 kg</td><td>140 km (25.6 kWh)</td><td>190 Nm</td><td>70 km/h</td><td>Electric power steering, 8.6-ft deck, 3–4 hr fast charging</td></tr>
-            <tr data-fuel="ev" data-class="pickup"><td><strong><a href="https://www.constructionworld.in/policy-updates-and-economic-news/jupiter-electric-mobility-targets-12m-with-/69805" target="_blank">Jupiter JEM Tez</a></strong></td><td><span class="badge badge-ev">EV · Pickup</span></td><td>~₹10.35 Lakh</td><td>1,050–1,500 kg</td><td>190–200+ km</td><td>250+ Nm (80 kW)</td><td>75+ km/h</td><td>Highest motor torque in e-LCV class; purpose-built truck chassis</td></tr>
-            <tr data-fuel="ice" data-class="mini"><td><strong><a href="https://smalltrucks.tatamotors.com/tata-ace-gold-cng-plus" target="_blank">Tata Ace Gold (CNG+ / Diesel)</a></strong></td><td><span class="badge badge-ice">ICE · Mini</span></td><td>₹4.84–₹6.87 Lakh</td><td>615–900 kg</td><td>~400 km tank (CNG+)</td><td>51 Nm (CNG)</td><td>70 km/h</td><td>1,400+ service outlets, highest resale liquidity in India</td></tr>
-            <tr data-fuel="ice" data-class="mini"><td><strong><a href="https://trucks.cardekho.com/en/trucks/maruti-suzuki/super-carry" target="_blank">Maruti Suzuki Super Carry</a></strong></td><td><span class="badge badge-ice">ICE · Mini</span></td><td>₹4.35–₹5.98 Lakh</td><td>630–750 kg</td><td>18–23.2 km/l or kg</td><td>104.4 Nm (Petrol)</td><td>80 km/h</td><td>4-cyl 1.2L K-Series refinement; 34% gradeability</td></tr>
-            <tr data-fuel="ice" data-class="pickup"><td><strong><a href="https://www.driviotrucks.com/news/ashok-leyland-dost-vs-tata-intra-v30-which-pickup-truck-is-better-for-your-business-in-2026" target="_blank">Tata Intra V30</a></strong></td><td><span class="badge badge-ice">ICE · Pickup</span></td><td>₹7.66–₹8.49 Lakh</td><td>1,300 kg</td><td>14 km/l (Diesel)</td><td>140 Nm</td><td>80 km/h</td><td>37% gradeability, tight 5.25m turning radius, EPS</td></tr>
-            <tr data-fuel="ice" data-class="pickup"><td><strong><a href="https://www.driviotrucks.com/news/ashok-leyland-dost-vs-tata-intra-v30-which-pickup-truck-is-better-for-your-business-in-2026" target="_blank">Ashok Leyland Dost+</a></strong></td><td><span class="badge badge-ice">ICE · Pickup</span></td><td>₹7.75–₹8.70 Lakh</td><td>1,500 kg</td><td>19.6 km/l (Diesel)</td><td>170 Nm</td><td>80 km/h</td><td>5-yr/2L km warranty, strong low-end torque for dense loads</td></tr>
-            <tr data-fuel="ice" data-class="pickup"><td><strong><a href="https://trucks.cardekho.com/en/trucks/mahindra/bolero-maxx-pik-up-hd" target="_blank">Mahindra Bolero Maxx Pik-Up HD</a></strong></td><td><span class="badge badge-ice">ICE · Pickup</span></td><td>₹9.62–₹11.04 Lakh</td><td>1,250–2,000 kg</td><td>17.2 km/l (Diesel/CNG)</td><td>200–220 Nm</td><td>80 km/h</td><td>Segment king for semi-urban/intercity heavy overloading &amp; 10-ft deck</td></tr>
+            <tr data-fuel="ev" data-class="mini">
+              <td><strong><a href="https://trucks.cardekho.com/en/trucks/tata/ace-pro-ev" target="_blank">Tata Ace Pro EV</a></strong></td>
+              <td><span class="badge badge-ev">EV · Mini</span></td>
+              <td>₹6.89 Lakh</td>
+              <td>750 kg</td>
+              <td>155 km (14.4 kWh)</td>
+              <td>29 kW PMSM</td>
+              <td>60 km/h</td>
+              <td>Lowest entry price for a 4W OEM EV; ₹0.7/km energy cost</td>
+            </tr>
+            <tr data-fuel="ev" data-class="mini">
+              <td><strong><a href="https://trucks.cardekho.com/en/trucks/mahindra/zeo" target="_blank">Mahindra Zeo</a></strong></td>
+              <td><span class="badge badge-ev">EV · Mini</span></td>
+              <td>₹7.96–₹8.56 Lakh</td>
+              <td>650–765 kg</td>
+              <td>135–160 km (18.4/21.3 kWh)</td>
+              <td>114 Nm</td>
+              <td>60 km/h</td>
+              <td>300V+ liquid-cooled LFP, 32% gradeability, optional ADAS &amp; DMS</td>
+            </tr>
+            <tr data-fuel="ev" data-class="pickup">
+              <td><strong><a href="https://trucks.cardekho.com/en/trucks/tata/ace-pro-ev" target="_blank">Euler Turbo EV 1000</a></strong></td>
+              <td><span class="badge badge-ev">EV · Pickup</span></td>
+              <td>₹6.00–₹8.35 Lakh</td>
+              <td>1,000 kg</td>
+              <td>~150–200 km cert.</td>
+              <td>15–30 kW</td>
+              <td>65–70 km/h</td>
+              <td>1-tonne payload under ₹8.5L; CCS fast charge (50 km in 15 min)</td>
+            </tr>
+            <tr data-fuel="ev" data-class="pickup">
+              <td><strong><a href="https://trucks.cardekho.com/en/compare/switch-mobility-iev-3-and-tata-ace-ev-1000" target="_blank">Tata Ace EV 1000</a></strong></td>
+              <td><span class="badge badge-ev">EV · Pickup</span></td>
+              <td>₹10.20–₹11.30 Lakh</td>
+              <td>1,000 kg</td>
+              <td>161 km (21.3 kWh)</td>
+              <td>130 Nm</td>
+              <td>60 km/h</td>
+              <td>7-yr/1.75L km battery warranty; Fleet Edge telematics</td>
+            </tr>
+            <tr data-fuel="ev" data-class="pickup">
+              <td><strong><a href="https://trucks.tractorjunction.com/en/euler-truck/storm-ev-t-1250" target="_blank">Euler Storm EV T1250 / T1500</a></strong></td>
+              <td><span class="badge badge-ev">EV · Pickup</span></td>
+              <td>₹8.99–₹9.50 Lakh</td>
+              <td>1,250–1,500 kg</td>
+              <td>140–210 km</td>
+              <td>140 Nm</td>
+              <td>70 km/h</td>
+              <td>4mm armoured chassis, 8-leaf suspension, Night Vision Assist</td>
+            </tr>
+            <tr data-fuel="ev" data-class="pickup">
+              <td><strong><a href="https://cavalo.in/euler-trucks/storm-ev-longrange-200" target="_blank">Euler Storm EV LR200</a></strong></td>
+              <td><span class="badge badge-ev">EV · Pickup</span></td>
+              <td>₹12.90 Lakh</td>
+              <td>1,250 kg</td>
+              <td>200+ km real-world</td>
+              <td>140 Nm</td>
+              <td>70 km/h</td>
+              <td>10-ft 330 cu.ft deck, ADAS collision alerts, 100 km in 15-min charge</td>
+            </tr>
+            <tr data-fuel="ev" data-class="pickup">
+              <td><strong><a href="https://trucks.cardekho.com/en/compare/switch-mobility-iev-3-and-tata-ace-ev-1000" target="_blank">Switch Mobility IeV3</a></strong></td>
+              <td><span class="badge badge-ev">EV · Pickup</span></td>
+              <td>₹12.32 Lakh</td>
+              <td>1,250 kg</td>
+              <td>140 km (25.6 kWh)</td>
+              <td>190 Nm</td>
+              <td>70 km/h</td>
+              <td>Electric power steering, 8.6-ft deck, 3–4 hr fast charging</td>
+            </tr>
+            <tr data-fuel="ev" data-class="pickup">
+              <td><strong><a href="https://www.constructionworld.in/policy-updates-and-economic-news/jupiter-electric-mobility-targets-12m-with-/69805" target="_blank">Jupiter JEM Tez</a></strong></td>
+              <td><span class="badge badge-ev">EV · Pickup</span></td>
+              <td>~₹10.35 Lakh</td>
+              <td>1,050–1,500 kg</td>
+              <td>190–200+ km</td>
+              <td>250+ Nm (80 kW)</td>
+              <td>75+ km/h</td>
+              <td>Highest motor torque in e-LCV class; purpose-built truck chassis</td>
+            </tr>
+            <tr data-fuel="ice" data-class="mini">
+              <td><strong><a href="https://smalltrucks.tatamotors.com/tata-ace-gold-cng-plus" target="_blank">Tata Ace Gold (CNG+ / Diesel)</a></strong></td>
+              <td><span class="badge badge-ice">ICE · Mini</span></td>
+              <td>₹4.84–₹6.87 Lakh</td>
+              <td>615–900 kg</td>
+              <td>~400 km tank (CNG+)</td>
+              <td>51 Nm (CNG)</td>
+              <td>70 km/h</td>
+              <td>1,400+ service outlets, highest resale liquidity in India</td>
+            </tr>
+            <tr data-fuel="ice" data-class="mini">
+              <td><strong><a href="https://trucks.cardekho.com/en/trucks/maruti-suzuki/super-carry" target="_blank">Maruti Suzuki Super Carry</a></strong></td>
+              <td><span class="badge badge-ice">ICE · Mini</span></td>
+              <td>₹4.35–₹5.98 Lakh</td>
+              <td>630–750 kg</td>
+              <td>18–23.2 km/l or kg</td>
+              <td>104.4 Nm (Petrol)</td>
+              <td>80 km/h</td>
+              <td>4-cyl 1.2L K-Series refinement; 34% gradeability</td>
+            </tr>
+            <tr data-fuel="ice" data-class="pickup">
+              <td><strong><a href="https://www.driviotrucks.com/news/ashok-leyland-dost-vs-tata-intra-v30-which-pickup-truck-is-better-for-your-business-in-2026" target="_blank">Tata Intra V30</a></strong></td>
+              <td><span class="badge badge-ice">ICE · Pickup</span></td>
+              <td>₹7.66–₹8.49 Lakh</td>
+              <td>1,300 kg</td>
+              <td>14 km/l (Diesel)</td>
+              <td>140 Nm</td>
+              <td>80 km/h</td>
+              <td>37% gradeability, tight 5.25m turning radius, EPS</td>
+            </tr>
+            <tr data-fuel="ice" data-class="pickup">
+              <td><strong><a href="https://www.driviotrucks.com/news/ashok-leyland-dost-vs-tata-intra-v30-which-pickup-truck-is-better-for-your-business-in-2026" target="_blank">Ashok Leyland Dost+</a></strong></td>
+              <td><span class="badge badge-ice">ICE · Pickup</span></td>
+              <td>₹7.75–₹8.70 Lakh</td>
+              <td>1,500 kg</td>
+              <td>19.6 km/l (Diesel)</td>
+              <td>170 Nm</td>
+              <td>80 km/h</td>
+              <td>5-yr/2L km warranty, strong low-end torque for dense loads</td>
+            </tr>
+            <tr data-fuel="ice" data-class="pickup">
+              <td><strong><a href="https://trucks.cardekho.com/en/trucks/mahindra/bolero-maxx-pik-up-hd" target="_blank">Mahindra Bolero Maxx Pik-Up HD</a></strong></td>
+              <td><span class="badge badge-ice">ICE · Pickup</span></td>
+              <td>₹9.62–₹11.04 Lakh</td>
+              <td>1,250–2,000 kg</td>
+              <td>17.2 km/l (Diesel/CNG)</td>
+              <td>200–220 Nm</td>
+              <td>80 km/h</td>
+              <td>Segment king for semi-urban/intercity heavy overloading &amp; 10-ft deck</td>
+            </tr>
           </tbody>
         </table>
       </div>
     </section>
 
+    <!-- 3. SPECIAL FEATURES -->
     <section id="features">
       <h2>3. Special Features Customers Value Most</h2>
       <div class="grid-3">
-        <div class="card"><h3>High-Voltage LFP &amp; Rapid Turnaround</h3><ul class="list-clean"><li><strong>300V+ Active Liquid Cooling:</strong> Essential in 45°C Indian summers to prevent derating (Mahindra Zeo, Euler Storm).</li><li><strong>CCS2 Fast Charging:</strong> 50–100 km top-ups in 15–45 minutes during warehouse loading windows.</li><li><strong>7-Year / 1.5–1.75L km Battery Warranty:</strong> Unlocks NBFC financing and resale confidence.</li></ul></div>
-        <div class="card"><h3>Deck Geometry &amp; Overloading Margin</h3><ul class="list-clean"><li><strong>8.2–10 ft Flat Decks &amp; 200–330 cu.ft Containers:</strong> E-commerce/FMCG buyers prioritize volume; construction/water buyers demand 8-leaf springs.</li><li><strong>30–37% Gradeability:</strong> Required for steep flyover ramps and basement dock approaches at full GVW.</li></ul></div>
-        <div class="card"><h3>Driver Comfort &amp; Connected Safety</h3><ul class="list-clean"><li><strong>EPS, Creep Mode &amp; Flat Resting Seat:</strong> Reduces fatigue across 10–12 hr shifts in dense city traffic.</li><li><strong>L1/L2 ADAS &amp; Telematics:</strong> Forward collision warnings, Night Vision Assist, and GPS geofencing cut accident downtime.</li></ul></div>
+        <div class="card">
+          <h3>High-Voltage LFP &amp; Rapid Turnaround</h3>
+          <ul class="list-clean">
+            <li><strong>300V+ Active Liquid Cooling:</strong> Essential in 45°C Indian summers to prevent derating (Mahindra Zeo, Euler Storm).</li>
+            <li><strong>CCS2 Fast Charging:</strong> Fleet operators demand 50–100 km top-ups in 15–45 minutes during warehouse loading windows.</li>
+            <li><strong>7-Year / 1.5–1.75L km Battery Warranty:</strong> Critical to unlock NBFC financing and resale confidence.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Deck Geometry &amp; Overloading Margin</h3>
+          <ul class="list-clean">
+            <li><strong>8.2–10 ft Flat Decks &amp; 200–330 cu.ft Containers:</strong> E-commerce/FMCG buyers prioritize cubic volume; construction/water buyers demand 8-leaf springs &amp; reinforced 4mm chassis.</li>
+            <li><strong>30–37% Gradeability:</strong> Required to climb steep flyover ramps and basement dock approaches at full GVW.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Driver Comfort &amp; Connected Safety</h3>
+          <ul class="list-clean">
+            <li><strong>EPS, Creep Mode &amp; Flat Resting Seat:</strong> Reduces fatigue across 10–12 hr shifts in dense city traffic.</li>
+            <li><strong>L1/L2 ADAS &amp; Telematics:</strong> Forward collision warnings, Night Vision Assist, and GPS geofencing (Euler Storm / Zeo) cut accident downtime.</li>
+            <li><strong>Driver Insurance Cover:</strong> Bundled ₹10 Lakh 3-year accident cover improves operator retention.</li>
+          </ul>
+        </div>
       </div>
     </section>
 
+    <!-- 4. 10-YEAR DEMAND -->
     <section id="demand">
       <h2>4. 10-Year Cargo Demand Outlook (2026–2036)</h2>
-      <p class="section-desc">India's overall SCV market is projected to grow at ~5.5% CAGR, while India's electric commercial vehicle market expands from <strong>USD 8.18B (2026)</strong> to <strong>USD 50.51B (2035)</strong> at <strong>21.74% CAGR</strong> (<a href="https://www.imarcgroup.com/india-electric-commercial-vehicles-market" target="_blank">IMARC Group</a>), with LCVs capturing 52% of total e-CV value.</p>
+      <p class="section-desc">
+        India's overall SCV market is projected to grow steadily at ~5.5% CAGR, while the electric commercial vehicle segment is forecast to expand from <strong>USD 8.18B (2026)</strong> to <strong>USD 50.51B (2035)</strong> at <strong>21.74% CAGR</strong> (<a href="https://www.imarcgroup.com/india-electric-commercial-vehicles-market" target="_blank">IMARC Group</a>), with LCVs capturing 52% of total e-CV value.
+      </p>
+
       <div class="grid-2">
         <div class="card">
           <h3>India e-CV Market Trajectory (USD Billion)</h3>
           <div class="svg-wrap">
             <svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg">
-              <defs><linearGradient id="ecvGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0F766E" stop-opacity="0.28"/><stop offset="100%" stop-color="#0F766E" stop-opacity="0.02"/></linearGradient></defs>
-              <g stroke="#E5E0D8" stroke-width="1" stroke-dasharray="3,3"><line x1="50" y1="30" x2="535" y2="30"/><line x1="50" y1="80" x2="535" y2="80"/><line x1="50" y1="130" x2="535" y2="130"/><line x1="50" y1="180" x2="535" y2="180"/></g>
+              <defs>
+                <linearGradient id="ecvGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#0F766E" stop-opacity="0.38"/>
+                  <stop offset="100%" stop-color="#0F766E" stop-opacity="0.02"/>
+                </linearGradient>
+              </defs>
+              <g stroke="#E5E0D8" stroke-width="1" stroke-dasharray="3,3">
+                <line x1="50" y1="30" x2="535" y2="30"/>
+                <line x1="50" y1="80" x2="535" y2="80"/>
+                <line x1="50" y1="130" x2="535" y2="130"/>
+                <line x1="50" y1="180" x2="535" y2="180"/>
+              </g>
               <line x1="50" y1="210" x2="535" y2="210" stroke="#9C958B" stroke-width="1.2"/>
-              <g fill="#6B665F" font-size="11" text-anchor="end"><text x="42" y="34">$60B</text><text x="42" y="84">$40B</text><text x="42" y="134">$20B</text><text x="42" y="184">$10B</text><text x="42" y="214">$0B</text></g>
+              <g fill="#6B665F" font-size="11" text-anchor="end">
+                <text x="42" y="34">$60B</text>
+                <text x="42" y="84">$40B</text>
+                <text x="42" y="134">$20B</text>
+                <text x="42" y="184">$10B</text>
+                <text x="42" y="214">$0B</text>
+              </g>
               <polygon points="75,189 155,183 245,164 345,120 445,54 515,24 515,210 75,210" fill="url(#ecvGrad)"/>
               <polyline points="75,189 155,183 245,164 345,120 445,54 515,24" fill="none" stroke="#0F766E" stroke-width="3" stroke-linecap="round"/>
               <g fill="#1F1E1D" font-size="11" text-anchor="middle">
@@ -544,27 +735,32 @@
                 <circle cx="245" cy="164" r="4.5" fill="#0F766E"/><text x="245" y="153">$18.11B</text><text x="245" y="228" fill="#6B665F">2030</text>
                 <circle cx="345" cy="120" r="4.5" fill="#0F766E"/><text x="345" y="109">$31.5B*</text><text x="345" y="228" fill="#6B665F">2033</text>
                 <circle cx="445" cy="54" r="4.5" fill="#0F766E"/><text x="445" y="43">$50.51B</text><text x="445" y="228" fill="#6B665F">2035</text>
-                <circle cx="515" cy="24" r="4.5" fill="#D97757"/><text x="515" y="15">$61.5B*</text><text x="515" y="228" fill="#6B665F">2036</text>
+                <circle cx="515" cy="24" r="4.5" fill="#14B8A6"/><text x="515" y="15">$61.5B*</text><text x="515" y="228" fill="#6B665F">2036</text>
               </g>
             </svg>
           </div>
-          <p class="kpi-sub">*2033 &amp; 2036 interpolated/extrapolated at IMARC's 21.74% CAGR.</p>
+          <p class="kpi-sub">*2033 &amp; 2036 interpolated/extrapolated at IMARC's 21.74% CAGR. LCVs represent 52% of total e-CV value.</p>
         </div>
+
         <div class="card">
           <h3>Structural Demand Catalysts &amp; Restraints</h3>
           <ul class="list-clean">
-            <li><strong>GST Cut Tailwind (28% → 18%):</strong> Lowered upfront on-road acquisition cost on commercial pickups (<a href="https://auto.economictimes.indiatimes.com/news/commercial-vehicle/small-commercial-vehicles-surge-in-demand-as-pick-ups-experience-double-digit-growth/126666529" target="_blank">ET Auto</a>).</li>
-            <li><strong>PM E-DRIVE e-Truck Incentives:</strong> ₹2.7–9.3 Lakh subsidy per electric truck, gated by a diesel scrappage Certificate of Deposit (<a href="https://www.eulermotors.com/en/blogs/top-electric-truck-manufacturers-in-india/" target="_blank">Euler Motors</a>).</li>
-            <li><strong>Cold Chain &amp; Q-Commerce:</strong> Cold chain growing at ~11% CAGR favors EV auxiliary e-PTO (<a href="https://www.marketdatapulse.com/reports/india-small-commercial-vehicle-market-3367" target="_blank">MarketDataPulse</a>).</li>
-            <li><strong>Key Restraint:</strong> 40–50% upfront EV price premium and 15–20% battery weight penalty stretch payback &gt;5 years for low-utilization rural buyers.</li>
+            <li><strong>GST Cut Tailwind (28% → 18%):</strong> Lowered upfront on-road acquisition cost on commercial pickups, accelerating replacement demand in FY26–FY27 (<a href="https://auto.economictimes.indiatimes.com/news/commercial-vehicle/small-commercial-vehicles-surge-in-demand-as-pick-ups-experience-double-digit-growth/126666529" target="_blank">ET Auto</a>).</li>
+            <li><strong>PM E-DRIVE e-Truck Incentives:</strong> Provides ₹2.7–9.3 Lakh subsidy per electric truck, gated by a Certificate of Deposit from scrapping an old diesel vehicle (<a href="https://www.eulermotors.com/en/blogs/top-electric-truck-manufacturers-in-india/" target="_blank">Euler Motors</a>).</li>
+            <li><strong>Cold Chain &amp; Q-Commerce:</strong> Cold chain logistics growing at ~11% CAGR requires auxiliary power (e-PTO) for reefer boxes—an inherent EV strength (<a href="https://www.marketdatapulse.com/reports/india-small-commercial-vehicle-market-3367" target="_blank">MarketDataPulse</a>).</li>
+            <li><strong>Key Restraint:</strong> e-SCVs still carry a 40–50% upfront price premium over ICE and 15–20% battery weight penalty, stretching payback &gt;5 years for low-utilization (&lt;60 km/day) rural buyers.</li>
           </ul>
         </div>
       </div>
     </section>
 
+    <!-- 5. STARTUP PENETRATION, CAPEX & VALIDATION -->
     <section id="startup">
       <h2>5. Startup Penetration, Manufacturing CAPEX &amp; Validation (5,000–10,000 Units/Yr)</h2>
-      <p class="section-desc">Entering 4W cargo is materially harder than 3W: Tata, Mahindra, and Ashok Leyland control service, resale, and captive NBFC financing, while N1 category vehicles face stricter crash/braking/AIS-038 Rev 2 homologation.</p>
+      <p class="section-desc">
+        Entering 4W cargo is materially harder than 3W: Tata, Mahindra, and Ashok Leyland control service, resale, and captive NBFC financing, while N1 category vehicles face stricter crash/braking/AIS-038 Rev 2 homologation. A startup can penetrate only via <strong>software-defined TCO, superior payload-to-price, or B2B fleet-first contracts</strong>.
+      </p>
+
       <div class="controls">
         <div class="btn-group" id="capexTabs">
           <button class="btn active" data-tab="ckd">Contract Mfg / CKD (₹18–38 Cr)</button>
@@ -572,9 +768,13 @@
           <button class="btn" data-tab="greenfield">Greenfield Plant (₹75–150 Cr)</button>
         </div>
       </div>
+
       <div class="card">
         <div class="tab-panel active" id="tab-ckd">
-          <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.8rem;"><h3>Contract Manufacturing / CKD Assembly (5,000–10,000 Units/Yr)</h3><span class="badge badge-ev">Recommended Entry · 6–9 Months</span></div>
+          <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.8rem;">
+            <h3>Contract Manufacturing / CKD Assembly (5,000–10,000 Units/Yr)</h3>
+            <span class="badge badge-ev">Recommended Entry · 6–9 Months</span>
+          </div>
           <div class="grid-4">
             <div class="card-alt"><div class="kpi-label">Setup CAPEX</div><div class="kpi-value ev-text">₹18–38 Cr</div><div class="kpi-sub">Shared press/paint via Tier-1 partner; dedicated final trim &amp; EOL testing</div></div>
             <div class="card-alt"><div class="kpi-label">Conversion Fee</div><div class="kpi-value">₹25k–45k / unit</div><div class="kpi-sub">Partner assembly margin per truck</div></div>
@@ -582,17 +782,25 @@
             <div class="card-alt"><div class="kpi-label">DVP&amp;R + PVP&amp;R Total</div><div class="kpi-value">₹8.5–18.5 Cr</div><div class="kpi-sub">Design/ARAI validation + assembly jigs/PPAP</div></div>
           </div>
         </div>
+
         <div class="tab-panel" id="tab-brownfield">
-          <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.8rem;"><h3>Brownfield Facility (5,000–10,000 Units/Yr)</h3><span class="badge badge-blue">Balanced Control · 9–12 Months</span></div>
+          <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.8rem;">
+            <h3>Brownfield Facility (5,000–10,000 Units/Yr)</h3>
+            <span class="badge badge-blue">Balanced Control · 9–12 Months</span>
+          </div>
           <div class="grid-4">
-            <div class="card-alt"><div class="kpi-label">Setup CAPEX</div><div class="kpi-value blue-text">₹35–75 Cr</div><div class="kpi-sub">Leased industrial shed (80k–120k sq.ft), semi-auto BIW weld shop, paint booth</div></div>
+            <div class="card-alt"><div class="kpi-label">Setup CAPEX</div><div class="kpi-value blue-text">₹35–75 Cr</div><div class="kpi-sub">Leased industrial shed (80k–120k sq.ft), semi-auto BIW weld shop, CED/paint booth</div></div>
             <div class="card-alt"><div class="kpi-label">Battery &amp; Powertrain Line</div><div class="kpi-value">₹12–22 Cr</div><div class="kpi-sub">HV pack assembly, leak &amp; EOL dyno rigs</div></div>
             <div class="card-alt"><div class="kpi-label">Prototypes (8–15 Mules)</div><div class="kpi-value">₹2.0–4.5 Cr</div><div class="kpi-sub">Structural, thermal &amp; durability mules</div></div>
             <div class="card-alt"><div class="kpi-label">DVP&amp;R + PVP&amp;R Total</div><div class="kpi-value">₹8.5–18.5 Cr</div><div class="kpi-sub">Full N1 ARAI/iCAT + CoP compliance</div></div>
           </div>
         </div>
+
         <div class="tab-panel" id="tab-greenfield">
-          <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.8rem;"><h3>Greenfield Factory (5,000–10,000 Units/Yr)</h3><span class="badge badge-ice">High Burn · 18–24 Months</span></div>
+          <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.8rem;">
+            <h3>Greenfield Factory (5,000–10,000 Units/Yr)</h3>
+            <span class="badge badge-ice">High Burn · 18–24 Months</span>
+          </div>
           <div class="grid-4">
             <div class="card-alt"><div class="kpi-label">Setup CAPEX</div><div class="kpi-value ice-text">₹75–150 Cr</div><div class="kpi-sub">Land, civil construction, full BIW stamping/welding, automated paint shop</div></div>
             <div class="card-alt"><div class="kpi-label">Tooling &amp; Dies</div><div class="kpi-value">₹25–45 Cr</div><div class="kpi-sub">Cabin sheet-metal dies &amp; chassis fixtures</div></div>
@@ -606,206 +814,425 @@
         <div class="card">
           <h3>Design Validation Cost (DVP&amp;R + N1 Homologation): ₹4.5–9.5 Cr</h3>
           <ul class="list-clean">
-            <li><strong>CAE, Crash &amp; Structural Simulation:</strong> ₹1.2–2.5 Cr (ECE R29 / AIS-029 cab strength, chassis fatigue).</li>
-            <li><strong>Physical Durability &amp; HV Thermal Testing:</strong> ₹2.5–5.0 Cr (1,00,000 km endurance, IP67 wading, 45°C gradeability).</li>
-            <li><strong>ARAI / iCAT N1 Type Approval (9–15 months):</strong> ₹0.8–2.0 Cr covering <a href="https://pcnindiaglobal.com/icat-certification-homologation/" target="_blank">AIS-038 Rev 2</a>, AIS-102, AIS-004 EMC, AIS-140, and ABS/braking.</li>
+            <li><strong>CAE, Crash &amp; Structural Simulation:</strong> ₹1.2–2.5 Cr (frontal/cab strength ECE R29 / AIS-029, chassis fatigue).</li>
+            <li><strong>Physical Durability &amp; HV Thermal Testing:</strong> ₹2.5–5.0 Cr (1,00,000 km rough-road endurance, IP67 wading, 45°C loaded gradeability).</li>
+            <li><strong>ARAI / iCAT N1 Type Approval (9–15 months):</strong> ₹0.8–2.0 Cr covering <a href="https://pcnindiaglobal.com/icat-certification-homologation/" target="_blank">AIS-038 Rev 2</a> (M &amp; N category EV battery safety), AIS-102 (CCS2 charging), AIS-004 EMC, AIS-140 telematics, and braking/ABS.</li>
           </ul>
         </div>
         <div class="card">
           <h3>Process Validation Cost (PVP&amp;R / PPAP / CoP): ₹4.0–9.0 Cr</h3>
           <ul class="list-clean">
-            <li><strong>BIW Welding Jigs &amp; Inspection Gauges:</strong> ₹2.0–4.5 Cr for dimensional repeatability.</li>
-            <li><strong>Vendor Tooling &amp; PPAP Runs:</strong> ₹1.5–3.5 Cr for Tier-1/Tier-2 trim, harness, and casting validation.</li>
-            <li><strong>Conformity of Production (CoP) &amp; EOL Rigs:</strong> ₹0.5–1.0 Cr for roll-test, brake dyno, HV hipots, and annual CoP audits.</li>
+            <li><strong>BIW Welding Jigs &amp; Inspection Gauges:</strong> ₹2.0–4.5 Cr for dimensional repeatability across cabin and ladder-frame chassis.</li>
+            <li><strong>Vendor Tooling &amp; PPAP Runs:</strong> ₹1.5–3.5 Cr for Tier-1/Tier-2 plastic trim, harness, and casting validation.</li>
+            <li><strong>Conformity of Production (CoP) &amp; EOL Rigs:</strong> ₹0.5–1.0 Cr for roll-test, brake dyno, HV hipots, and annual ARAI/iCAT CoP audits.</li>
           </ul>
         </div>
       </div>
     </section>
 
+    <!-- 6. BENCHMARK INVESTMENTS -->
     <section id="benchmarks">
       <h2>6. Real-World 4W EV Commercial Startup &amp; OEM Investments</h2>
       <div class="table-wrap">
         <table>
-          <thead><tr><th>Company</th><th>4W Cargo Platform</th><th>Capital / Capex Benchmark</th><th>2026 Market Traction</th></tr></thead>
+          <thead>
+            <tr>
+              <th>Company</th>
+              <th>4W Cargo Platform</th>
+              <th>Capital / Capex Benchmark</th>
+              <th>2026 Market Traction</th>
+            </tr>
+          </thead>
           <tbody>
-            <tr><td><strong><a href="https://www.autocarpro.in/analysis-sales/electric-cv-sales-jump-155-percent-to-23540-units-tata-motors-tops-but-euler-motors-shines-134690" target="_blank">Euler Motors</a></strong></td><td>Storm EV T1250 / LR200, Turbo EV 1000</td><td>~₹1,900 Cr ($229M) total raised (incl. debt) across 3W &amp; 4W scaling</td><td>FY26 revenue ₹402 Cr; surged from 4% to <strong>20% India e-CV share</strong> (Jan–Aug 2026)</td></tr>
-            <tr><td><strong><a href="https://www.constructionworld.in/policy-updates-and-economic-news/jupiter-electric-mobility-targets-12m-with-/69805" target="_blank">Jupiter Electric Mobility (JEM)</a></strong></td><td>JEM Tez (1.05–1.5T e-LCV)</td><td>$18M (~₹150 Cr) invested; Pithampur plant built for 8,000–10,000 units/yr</td><td>Targeting $12M Year-1 revenue; partnered with <a href="https://auto.economictimes.indiatimes.com/news/commercial-vehicle/tata-capital-partners-with-jupiter-electric-mobility-for-e-lcv-financing/124605214" target="_blank">Tata Capital</a></td></tr>
-            <tr><td><strong><a href="https://m.economictimes.com/industry/renewables/switch-mobility-earmarks-rs-500-crore-for-expansion-plans-6-7-new-electric-vehicle-models-by-2027/articleshow/136496056.cms" target="_blank">Switch Mobility</a></strong></td><td>IeV3 (1.25T) &amp; IeV4 (1.75T)</td><td>₹500 Cr earmarked (Dec 2026) for 6–7 new EV models &amp; expansion by 2027</td><td>#4 in India e-SCVs; backed by Ashok Leyland's capital &amp; CV dealer network</td></tr>
-            <tr><td><strong>Tata Motors &amp; Mahindra</strong></td><td>Ace Pro EV, Ace EV 1000, Zeo</td><td>Leveraged existing Ace/Jeeto BIW &amp; stamping lines</td><td>Tata holds #1 e-CV share (33%); Mahindra #3 in e-SCV with Zeo</td></tr>
+            <tr>
+              <td><strong><a href="https://www.autocarpro.in/analysis-sales/electric-cv-sales-jump-155-percent-to-23540-units-tata-motors-tops-but-euler-motors-shines-134690" target="_blank">Euler Motors</a></strong></td>
+              <td>Storm EV T1250 / LR200, Turbo EV 1000</td>
+              <td>~₹1,900 Cr ($229M) total raised (incl. debt) across 3W &amp; 4W scaling</td>
+              <td>FY26 revenue ₹402 Cr; surged from 4% to <strong>20% India e-CV share</strong> (Jan–Aug 2026)</td>
+            </tr>
+            <tr>
+              <td><strong><a href="https://www.constructionworld.in/policy-updates-and-economic-news/jupiter-electric-mobility-targets-12m-with-/69805" target="_blank">Jupiter Electric Mobility (JEM)</a></strong></td>
+              <td>JEM Tez (1.05–1.5T e-LCV)</td>
+              <td>$18M (~₹150 Cr) invested; Pithampur plant built for 8,000–10,000 units/yr</td>
+              <td>Targeting $12M Year-1 revenue; partnered with <a href="https://auto.economictimes.indiatimes.com/news/commercial-vehicle/tata-capital-partners-with-jupiter-electric-mobility-for-e-lcv-financing/124605214" target="_blank">Tata Capital</a> for fleet financing</td>
+            </tr>
+            <tr>
+              <td><strong><a href="https://m.economictimes.com/industry/renewables/switch-mobility-earmarks-rs-500-crore-for-expansion-plans-6-7-new-electric-vehicle-models-by-2027/articleshow/136496056.cms" target="_blank">Switch Mobility</a></strong></td>
+              <td>IeV3 (1.25T) &amp; IeV4 (1.75T)</td>
+              <td>₹500 Cr earmarked (Dec 2026) for 6–7 new EV models &amp; expansion by 2027</td>
+              <td>#4 in India e-SCVs; backed by Ashok Leyland's capital &amp; CV dealer network</td>
+            </tr>
+            <tr>
+              <td><strong>Tata Motors &amp; Mahindra</strong></td>
+              <td>Ace Pro EV, Ace EV 1000, Zeo</td>
+              <td>Leveraged existing Ace/Jeeto BIW &amp; stamping lines (Brownfield-like economics)</td>
+              <td>Tata holds #1 e-CV share (33%); Mahindra #3 in e-SCV with Zeo</td>
+            </tr>
           </tbody>
         </table>
       </div>
     </section>
 
+    <!-- 7. BOM COST -->
     <section id="bom">
       <h2>7. Estimated BOM Cost Breakdown (1T–1.25T e-SCV Class)</h2>
-      <p class="section-desc">Based on 5,000–10,000 units/year localization for a 21–26 kWh 4W mini-pickup (Euler Storm T1250 / Tata Ace EV 1000 class, ₹8.99–₹10.50 Lakh ex-showroom). Estimated direct BOM sits at <strong>₹5.95–₹7.25 Lakh</strong> per vehicle.</p>
+      <p class="section-desc">
+        Based on 5,000–10,000 units/year localization for a 21–26 kWh 4W mini-pickup (Euler Storm T1250 / Tata Ace EV 1000 class, ₹8.99–₹10.50 Lakh ex-showroom). Estimated direct BOM sits at <strong>₹5.95–₹7.25 Lakh</strong> per vehicle.
+      </p>
+
       <div class="grid-2">
         <div class="card">
           <h3>Component Cost Share (₹5.95–7.25 Lakh Total BOM)</h3>
-          <div class="bar-row"><div class="bar-head"><span>LFP Battery Pack (21–26 kWh) + Liquid Cooling + BMS (~40%)</span><strong>₹2.40–2.90 L</strong></div><div class="bar-track"><div class="bar-fill" style="width:40%; background:var(--accent-ev);"></div></div></div>
-          <div class="bar-row"><div class="bar-head"><span>BIW Cabin, Ladder Chassis &amp; Cargo Deck (~20%)</span><strong>₹1.20–1.45 L</strong></div><div class="bar-track"><div class="bar-fill" style="width:20%; background:var(--accent-blue);"></div></div></div>
-          <div class="bar-row"><div class="bar-head"><span>E-Powertrain: 30–40 kW PMSM, Inverter, Gearbox (~17%)</span><strong>₹1.00–1.25 L</strong></div><div class="bar-track"><div class="bar-fill" style="width:17%; background:var(--accent-purple);"></div></div></div>
-          <div class="bar-row"><div class="bar-head"><span>LV Electronics, OBC/CCS2, Telematics &amp; Harness (~12%)</span><strong>₹0.70–0.85 L</strong></div><div class="bar-track"><div class="bar-fill" style="width:12%; background:var(--accent-ice);"></div></div></div>
-          <div class="bar-row"><div class="bar-head"><span>Suspension, Brakes (Disc/Drum + ABS), Tyres &amp; EPS (~11%)</span><strong>₹0.65–0.80 L</strong></div><div class="bar-track"><div class="bar-fill" style="width:11%; background:var(--accent-claude);"></div></div></div>
+          <div class="bar-row">
+            <div class="bar-head"><span>LFP Battery Pack (21–26 kWh) + Liquid Cooling + BMS (~40%)</span><strong>₹2.40–2.90 L</strong></div>
+            <div class="bar-track"><div class="bar-fill" style="width:40%; background:var(--accent-ev);"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-head"><span>BIW Cabin, Ladder Chassis &amp; Cargo Deck (~20%)</span><strong>₹1.20–1.45 L</strong></div>
+            <div class="bar-track"><div class="bar-fill" style="width:20%; background:var(--accent-blue);"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-head"><span>E-Powertrain: 30–40 kW PMSM, Inverter, Gearbox (~17%)</span><strong>₹1.00–1.25 L</strong></div>
+            <div class="bar-track"><div class="bar-fill" style="width:17%; background:var(--accent-purple);"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-head"><span>LV Electronics, OBC/CCS2, Telematics &amp; Harness (~12%)</span><strong>₹0.70–0.85 L</strong></div>
+            <div class="bar-track"><div class="bar-fill" style="width:12%; background:var(--accent-ice);"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-head"><span>Suspension, Brakes (Disc/Drum + ABS), Tyres &amp; EPS (~11%)</span><strong>₹0.65–0.80 L</strong></div>
+            <div class="bar-track"><div class="bar-fill" style="width:11%; background:#ec4899;"></div></div>
+          </div>
         </div>
+
         <div class="card">
           <h3>Unit Margin Reality at 5k–10k Scale</h3>
           <ul class="list-clean">
             <li><strong>Target Ex-Showroom (1T–1.25T):</strong> ₹8.25–₹9.25 Lakh (excl. 5% EV GST).</li>
             <li><strong>Direct BOM (5k–10k/yr):</strong> ₹6.0–₹7.2 Lakh (~72–78% of ex-showroom).</li>
-            <li><strong>Conversion + Inbound Logistics + Warranty:</strong> ₹0.85–₹1.25 Lakh/unit.</li>
-            <li><strong>Gross Margin Window:</strong> ~10–14% at 5k–10k volume.</li>
+            <li><strong>Conversion + Inbound Logistics + Warranty Provision:</strong> ₹0.85–₹1.25 Lakh/unit.</li>
+            <li><strong>Gross Margin Window:</strong> ~10–14% at 5k–10k volume—meaning <strong>working capital &amp; battery cell pricing</strong> decide survival until volumes cross 15,000+ units/yr.</li>
           </ul>
-          <div class="callout callout-claude"><strong>Takeaway:</strong> Launching with a 14–18 kWh modular pack (Ace Pro EV / Zeo model) trims BOM by ~₹0.70–0.90 Lakh, enabling sub-₹7.5 Lakh pricing for intracity fleets.</div>
+          <div class="callout callout-blue">
+            <strong>Takeaway:</strong> Launching with a 14–18 kWh modular pack (Ace Pro EV / Zeo model) trims BOM by ~₹0.70–0.90 Lakh, enabling sub-₹7.5 Lakh pricing for intracity fleets.
+          </div>
         </div>
       </div>
     </section>
 
+    <!-- 8. OPTIMAL EV SPEC -->
     <section id="optimal">
       <h2>8. Optimal Spec for a New EV 4-Wheeler Cargo Startup</h2>
       <div class="grid-3">
-        <div class="card"><div class="kpi-label">Optimal Range &amp; Battery</div><div class="kpi-value ev-text">160–180 km Real-World</div><p class="kpi-sub">22–26 kWh liquid-cooled LFP pack with CCS2 fast charge (100 km in 30–40 min).</p></div>
-        <div class="card"><div class="kpi-label">Optimal Payload &amp; Deck</div><div class="kpi-value blue-text">1,000–1,250 kg</div><p class="kpi-sub">8.5–9.2 ft load body (240–270 cu.ft container option).</p></div>
-        <div class="card"><div class="kpi-label">Optimal Price Point</div><div class="kpi-value claude-text">₹7.50–₹8.50 Lakh</div><p class="kpi-sub">Ex-showroom parity with Intra V30 / Dost+ diesel models.</p></div>
+        <div class="card">
+          <div class="kpi-label">Optimal Range &amp; Battery</div>
+          <div class="kpi-value ev-text">160–180 km Real-World</div>
+          <p class="kpi-sub">22–26 kWh liquid-cooled LFP pack with CCS2 fast charge (100 km in 30–40 min). Eliminates range anxiety for 2-shift intracity &amp; peri-urban runs.</p>
+        </div>
+        <div class="card">
+          <div class="kpi-label">Optimal Payload &amp; Deck</div>
+          <div class="kpi-value blue-text">1,000–1,250 kg</div>
+          <p class="kpi-sub">8.5–9.2 ft load body (240–270 cu.ft container option). Captures the high-margin gap between 750 kg mini-trucks and 1.5T–2T pickups.</p>
+        </div>
+        <div class="card">
+          <div class="kpi-label">Optimal Price Point</div>
+          <div class="kpi-value ice-text">₹7.50–₹8.50 Lakh</div>
+          <p class="kpi-sub">Ex-showroom parity with Tata Intra V30 / Ashok Leyland Dost+ diesel models, delivering immediate Day-1 EMI + fuel savings.</p>
+        </div>
       </div>
     </section>
 
+    <!-- 9. LIFESPAN & AGE SPLIT -->
     <section id="demographics">
       <h2>9. Vehicle Lifespan &amp; Buyer / Driver Age Demographics</h2>
       <div class="grid-2">
         <div class="card">
           <h3>Commercial 4W Lifespan &amp; Scrappage Rules</h3>
           <ul class="list-clean">
-            <li><strong>15-Year Regulatory Fitness Trigger:</strong> Under MoRTH's <a href="https://www.policybazaar.com/motor-insurance/car-insurance/articles/vehicle-scrappage-policy-in-india/" target="_blank">V-VMP</a>, mandatory Automated Testing Station (ATS) clearance at 15 years (<a href="https://www.biggwheels.in/blog/vehicle-scrappage-policy-india-older-used-trucks" target="_blank">BiggWheels</a>).</li>
-            <li><strong>ICE Real-World Economic Life:</strong> <strong>8–12 years</strong> (3.5–5.5 Lakh km).</li>
-            <li><strong>EV Chassis vs. Battery Life:</strong> <strong>8–10 years</strong> chassis; <strong>6–8 years</strong> primary LFP pack life (1,500–2,000+ cycles).</li>
+            <li><strong>15-Year Regulatory Fitness Trigger:</strong> Under MoRTH's <a href="https://www.policybazaar.com/motor-insurance/car-insurance/articles/vehicle-scrappage-policy-in-india/" target="_blank">Vehicle Scrappage Policy (V-VMP)</a>, commercial vehicles require fitness renewal every 2 years up to 8 years, annually from years 8–15, and mandatory Automated Testing Station (ATS) clearance at 15 years (<a href="https://www.biggwheels.in/blog/vehicle-scrappage-policy-india-older-used-trucks" target="_blank">BiggWheels</a>).</li>
+            <li><strong>ICE Real-World Economic Life:</strong> <strong>8–12 years</strong> (3.5–5.5 Lakh km) before major engine/gearbox overhaul makes upkeep uneconomical.</li>
+            <li><strong>EV Chassis vs. Battery Life:</strong> <strong>8–10 years</strong> chassis/motor life; <strong>6–8 years</strong> primary LFP pack life (1,500–2,000+ cycles, ~2.0–2.5 Lakh km) before second-life stationary storage repurposing.</li>
           </ul>
         </div>
+
         <div class="card">
-          <h3>Indian Truck Driver &amp; Fleet Owner Age Split (<a href="https://savelifefoundation.org/wp-content/uploads/2020/02/design-single-page-27th-feb-2020.pdf" target="_blank">SaveLIFE Foundation</a>)</h3>
-          <div class="bar-row"><div class="bar-head"><span>18–25 yrs (Entry drivers · Fleet owners: 4.0%)</span><strong>13.2%</strong></div><div class="bar-track"><div class="bar-fill" style="width:13.2%; background:#60A5FA;"></div></div></div>
-          <div class="bar-row"><div class="bar-head"><span>26–40 yrs (Core drivers · Fleet owners: 51.5%)</span><strong>55.4%</strong></div><div class="bar-track"><div class="bar-fill" style="width:55.4%; background:var(--accent-claude);"></div></div></div>
-          <div class="bar-row"><div class="bar-head"><span>41–60 yrs (Veteran drivers · Fleet owners: 41.6%)</span><strong>29.9%</strong></div><div class="bar-track"><div class="bar-fill" style="width:29.9%; background:var(--accent-ev);"></div></div></div>
-          <div class="bar-row"><div class="bar-head"><span>Above 60 yrs (Fleet owners: 2.9%)</span><strong>1.5%</strong></div><div class="bar-track"><div class="bar-fill" style="width:4%; background:#9C958B;"></div></div></div>
+          <h3>Indian Truck Driver &amp; Fleet Owner Age Split</h3>
+          <p class="kpi-sub" style="margin-bottom:0.85rem;">Survey of 1,217 Indian commercial truck drivers &amp; fleet owners (<a href="https://savelifefoundation.org/wp-content/uploads/2020/02/design-single-page-27th-feb-2020.pdf" target="_blank">SaveLIFE Foundation</a>):</p>
+          <div class="bar-row">
+            <div class="bar-head"><span>18–25 yrs (Entry drivers · Fleet owners: 4.0%)</span><strong>13.2%</strong></div>
+            <div class="bar-track"><div class="bar-fill" style="width:13.2%; background:#B85A3A;"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-head"><span>26–40 yrs (Core drivers · Fleet owners: 51.5%)</span><strong>55.4%</strong></div>
+            <div class="bar-track"><div class="bar-fill" style="width:55.4%; background:var(--accent-blue);"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-head"><span>41–60 yrs (Veteran drivers · Fleet owners: 41.6%)</span><strong>29.9%</strong></div>
+            <div class="bar-track"><div class="bar-fill" style="width:29.9%; background:var(--accent-purple);"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-head"><span>Above 60 yrs (Fleet owners: 2.9%)</span><strong>1.5%</strong></div>
+            <div class="bar-track"><div class="bar-fill" style="width:4%; background:#9C958B;"></div></div>
+          </div>
         </div>
       </div>
     </section>
 
+    <!-- 10. AUTONOMY & DUAL S-CURVES -->
     <section id="autonomy">
       <h2>10. Full Autonomy Trend in Indian 4W Cargo &amp; Dual S-Curves (2018–2040)</h2>
-      <p class="section-desc">4W mini-trucks and pickups are far better hardware hosts for autonomy than 3Ws. Open-road L4/L5 remains &lt;1% through 2036, while closed-campus L4 (ports, MMLPs, industrial parks) scales first and L1/L2 ADAS becomes standard on fleet e-SCVs.</p>
+      <p class="section-desc">
+        Compared to 3-wheelers, 4W mini-trucks and pickups are <strong>far better hardware hosts</strong> for autonomy (4-wheel stability, hydraulic/EPS actuation, higher alternator/HV power budget, enclosed cabin). Open-road L4/L5 remains &lt;1% through 2036 due to unstructured traffic, while <strong>closed-campus L4</strong> (ports, MMLPs, industrial parks) scales first and <strong>L1/L2 ADAS</strong> becomes standard on fleet e-SCVs.
+      </p>
+
       <div class="card">
         <h3>Dual Technology S-Curve: India 4W e-SCV Electrification vs. Cargo Autonomy (2018–2040)</h3>
         <div class="svg-wrap">
           <svg viewBox="0 0 760 320" xmlns="http://www.w3.org/2000/svg">
-            <g stroke="#E5E0D8" stroke-width="1" stroke-dasharray="3,3"><line x1="65" y1="35" x2="720" y2="35"/><line x1="65" y1="90" x2="720" y2="90"/><line x1="65" y1="145" x2="720" y2="145"/><line x1="65" y1="200" x2="720" y2="200"/><line x1="65" y1="255" x2="720" y2="255"/></g>
+            <g stroke="#E5E0D8" stroke-width="1" stroke-dasharray="3,3">
+              <line x1="65" y1="35" x2="720" y2="35"/>
+              <line x1="65" y1="90" x2="720" y2="90"/>
+              <line x1="65" y1="145" x2="720" y2="145"/>
+              <line x1="65" y1="200" x2="720" y2="200"/>
+              <line x1="65" y1="255" x2="720" y2="255"/>
+            </g>
+            <!-- Vertical 2026 marker -->
             <line x1="298" y1="25" x2="298" y2="265" stroke="#9C958B" stroke-width="1.5" stroke-dasharray="5,4"/>
             <text x="298" y="18" fill="#1F1E1D" font-size="11" font-weight="700" text-anchor="middle">2026 (Today)</text>
-            <g fill="#6B665F" font-size="11" text-anchor="end"><text x="56" y="39">100%</text><text x="56" y="94">75%</text><text x="56" y="149">50%</text><text x="56" y="204">25%</text><text x="56" y="259">0%</text></g>
-            <path d="M 75,254 C 170,253 245,250 298,245 C 365,235 425,180 485,120 C 545,65 620,48 710,44" fill="none" stroke="#0F766E" stroke-width="3.5" stroke-linecap="round"/>
-            <path d="M 75,255 C 200,255 265,254 298,253 C 390,252 475,244 555,220 C 615,202 665,188 710,178" fill="none" stroke="#D97757" stroke-width="3.5" stroke-linecap="round"/>
-            <circle cx="298" cy="245" r="5" fill="#0F766E"/><text x="308" y="236" fill="#0F766E" font-size="11" font-weight="600">~4.5% e-SCV (Early Inflection)</text>
-            <circle cx="555" cy="83" r="5" fill="#0F766E"/><text x="555" y="70" fill="#0F766E" font-size="11" font-weight="600" text-anchor="middle">~78% EV (2036)</text>
-            <circle cx="710" cy="44" r="5" fill="#0F766E"/><text x="705" y="34" fill="#0F766E" font-size="11" text-anchor="end">~92% (2040)</text>
-            <circle cx="298" cy="253" r="4.5" fill="#D97757"/><text x="308" y="268" fill="#B85A3A" font-size="11">&lt;1% Closed-Yard L4 Pilots</text>
-            <circle cx="555" cy="220" r="5" fill="#D97757"/><text x="555" y="210" fill="#B85A3A" font-size="11" font-weight="600" text-anchor="middle">~16% Yard/Corridor L4 (2036)</text>
-            <circle cx="710" cy="178" r="5" fill="#D97757"/><text x="705" y="168" fill="#B85A3A" font-size="11" text-anchor="end">~32% (2040)</text>
-            <g fill="#6B665F" font-size="11" text-anchor="middle"><text x="75" y="285">2018</text><text x="186" y="285">2022</text><text x="298" y="285">2026</text><text x="426" y="285">2030</text><text x="555" y="285">2036</text><text x="710" y="285">2040</text></g>
-            <rect x="75" y="30" width="12" height="4" fill="#0F766E" rx="2"/><text x="93" y="35" fill="#1F1E1D" font-size="11">India 4W e-SCV Electrification S-Curve (~5 yrs behind 3W)</text>
-            <rect x="75" y="48" width="12" height="4" fill="#D97757" rx="2"/><text x="93" y="53" fill="#1F1E1D" font-size="11">4W Cargo Autonomy S-Curve (Closed-Campus L4 / Hub-to-Hub)</text>
+
+            <g fill="#6B665F" font-size="11" text-anchor="end">
+              <text x="56" y="39">100%</text>
+              <text x="56" y="94">75%</text>
+              <text x="56" y="149">50%</text>
+              <text x="56" y="204">25%</text>
+              <text x="56" y="259">0%</text>
+            </g>
+
+            <!-- 4W EV S-Curve: 2018(~0.1%) -> 2026(~4.5%) -> 2030(~24%) -> 2034(~60%) -> 2036(~78%) -> 2040(~92%) -->
+            <path d="M 75,254 C 170,253 245,250 298,245 C 365,235 425,180 485,120 C 545,65 620,48 710,44"
+                  fill="none" stroke="#0F766E" stroke-width="3.5" stroke-linecap="round"/>
+
+            <!-- Autonomy S-Curve (Closed-Yard L4 + L3/L4 Corridors): 2018(0%) -> 2026(<1%) -> 2030(2.5%) -> 2036(16%) -> 2040(32%) -->
+            <path d="M 75,255 C 200,255 265,254 298,253 C 390,252 475,244 555,220 C 615,202 665,188 710,178"
+                  fill="none" stroke="#D97757" stroke-width="3.5" stroke-linecap="round"/>
+
+            <!-- Points -->
+            <circle cx="298" cy="245" r="5" fill="#0F766E"/>
+            <text x="308" y="236" fill="#0F766E" font-size="11" font-weight="600">~4.5% e-SCV (Early Inflection)</text>
+
+            <circle cx="555" cy="83" r="5" fill="#0F766E"/>
+            <text x="555" y="70" fill="#0F766E" font-size="11" font-weight="600" text-anchor="middle">~78% EV (2036)</text>
+
+            <circle cx="710" cy="44" r="5" fill="#0F766E"/>
+            <text x="705" y="34" fill="#0F766E" font-size="11" text-anchor="end">~92% (2040)</text>
+
+            <circle cx="298" cy="253" r="4.5" fill="#D97757"/>
+            <text x="308" y="268" fill="#B85A3A" font-size="11">&lt;1% Closed-Yard L4 Pilots</text>
+
+            <circle cx="555" cy="220" r="5" fill="#D97757"/>
+            <text x="555" y="210" fill="#B85A3A" font-size="11" font-weight="600" text-anchor="middle">~16% Yard/Corridor L4 (2036)</text>
+
+            <circle cx="710" cy="178" r="5" fill="#D97757"/>
+            <text x="705" y="168" fill="#B85A3A" font-size="11" text-anchor="end">~32% (2040)</text>
+
+            <g fill="#6B665F" font-size="11" text-anchor="middle">
+              <text x="75" y="285">2018</text>
+              <text x="186" y="285">2022</text>
+              <text x="298" y="285">2026</text>
+              <text x="426" y="285">2030</text>
+              <text x="555" y="285">2036</text>
+              <text x="710" y="285">2040</text>
+            </g>
+
+            <!-- Legend -->
+            <rect x="75" y="30" width="12" height="4" fill="#0F766E" rx="2"/>
+            <text x="93" y="35" fill="#1F1E1D" font-size="11">India 4W e-SCV Electrification S-Curve (~5 yrs behind 3W)</text>
+            <rect x="75" y="48" width="12" height="4" fill="#D97757" rx="2"/>
+            <text x="93" y="53" fill="#1F1E1D" font-size="11">4W Cargo Autonomy S-Curve (Closed-Campus L4 / Hub-to-Hub)</text>
           </svg>
         </div>
       </div>
     </section>
 
+    <!-- 11. FLEET DATA OPPORTUNITY -->
     <section id="fleetdata">
       <h2>11. Fleet Opportunity: LiDAR, Radar &amp; Vision Data Collection</h2>
+      <p class="section-desc">
+        4W cargo pickups run predictable 80–160 km/day intracity and peri-urban routes with generous cabin-roof and bumper mounting real estate. Deploying a tiered sensor stack turns commercial deliveries into a proprietary Indian road-intelligence flywheel.
+      </p>
+
       <div class="grid-3">
-        <div class="card"><span class="badge badge-blue">Tier 1 · 100% of Fleet</span><h3 style="margin-top:0.6rem;">Vision + IMU + CAN Logger</h3><div class="kpi-value blue-text" style="font-size:1.35rem;">₹12,000–₹22,000 / truck</div><p class="kpi-sub">Dual dashcams (road + DMS), 6-axis IMU, and CAN telemetry for L1/L2 FCW/LDW alerts and insurance savings.</p></div>
-        <div class="card"><span class="badge badge-ev">Tier 2 · 10–20% of Fleet</span><h3 style="margin-top:0.6rem;">Vision + 4D Imaging Radar</h3><div class="kpi-value ev-text" style="font-size:1.35rem;">₹32,000–₹55,000 / truck</div><p class="kpi-sub">All-weather 4D radar for monsoon rain, dust, and night-highway velocity mapping.</p></div>
-        <div class="card"><span class="badge badge-claude">Tier 3 · 1–2% "Golden" Fleet</span><h3 style="margin-top:0.6rem;">LiDAR + 4D Radar + 360° Cam</h3><div class="kpi-value claude-text" style="font-size:1.35rem;">₹1.8–₹3.2 Lakh / truck</div><p class="kpi-sub">Roof-bar solid-state LiDAR + RTK-GNSS to auto-label 3D point clouds and train Indian perception models.</p></div>
+        <div class="card">
+          <span class="badge badge-blue">Tier 1 · 100% of Fleet</span>
+          <h3 style="margin-top:0.6rem;">Vision + IMU + CAN Logger</h3>
+          <div class="kpi-value blue-text" style="font-size:1.35rem;">₹12,000–₹22,000 / truck</div>
+          <p class="kpi-sub">Dual dashcams (road + DMS), 6-axis IMU, and CAN telemetry. Powers L1/L2 FCW/LDW alerts (already emerging on Zeo &amp; Storm EV) and cuts fleet insurance claims.</p>
+        </div>
+        <div class="card">
+          <span class="badge badge-ev">Tier 2 · 10–20% of Fleet</span>
+          <h3 style="margin-top:0.6rem;">Vision + 4D Imaging Radar</h3>
+          <div class="kpi-value ev-text" style="font-size:1.35rem;">₹32,000–₹55,000 / truck</div>
+          <p class="kpi-sub">Adds all-weather 4D radar for monsoon rain, dust, and night-highway blind-spot mapping—capturing velocity vectors of unlit 2Ws/3Ws/pedestrians.</p>
+        </div>
+        <div class="card">
+          <span class="badge badge-purple">Tier 3 · 1–2% "Golden" Fleet</span>
+          <h3 style="margin-top:0.6rem;">LiDAR + 4D Radar + 360° Cam</h3>
+          <div class="kpi-value purple-text" style="font-size:1.35rem;">₹1.8–₹3.2 Lakh / truck</div>
+          <p class="kpi-sub">Roof-bar solid-state LiDAR + RTK-GNSS on high-utilization metro trucks to auto-label 3D point clouds and train Indian perception foundation models.</p>
+        </div>
       </div>
-      <div class="callout callout-claude" style="margin-top:1.1rem;"><strong>Three Immediate Monetization Paths:</strong> (1) <strong>ADAS &amp; Insurance Savings:</strong> 15–25% lower accident claim loss ratios; (2) <strong>Unstructured Edge-Case Dataset Licensing:</strong> Selling annotated Indian mixed-traffic clips to ADAS/AV Tier-1s; (3) <strong>Hyperlocal Infrastructure &amp; Curb Maps:</strong> Real-time pothole and loading-bay intelligence.</div>
+
+      <div class="callout" style="margin-top:1.1rem;">
+        <strong>Three Immediate Monetization Paths:</strong> (1) <strong>ADAS &amp; Insurance Savings:</strong> 15–25% lower accident/claim loss ratios for captive B2B fleets; (2) <strong>Unstructured Edge-Case Dataset Licensing:</strong> Selling annotated Indian mixed-traffic, cattle, wrong-way 2W, and monsoon clips to global ADAS/AV Tier-1s; (3) <strong>Hyperlocal Infrastructure &amp; Curb Maps:</strong> Real-time pothole, low-bridge, and loading-bay availability feeds for logistics &amp; municipal planning.
+      </div>
     </section>
 
+    <!-- 12. INTERACTIVE TCO CALCULATOR -->
     <section id="tco">
       <h2>12. Interactive 4W EV vs. Diesel/CNG Payback Calculator</h2>
+      <p class="section-desc">Adjust daily utilization, upfront prices, and energy costs to model 5-year Total Cost of Ownership (TCO) for a 1-tonne 4W cargo truck.</p>
+
       <div class="grid-2">
         <div class="card">
-          <div class="slider-group"><div class="slider-head"><span>Daily Distance</span><strong id="valKm">110 km/day</strong></div><input type="range" id="inKm" min="50" max="220" step="5" value="110" /></div>
-          <div class="slider-group"><div class="slider-head"><span>EV Ex-Showroom Price</span><strong id="valEvPrice">₹8.50 Lakh</strong></div><input type="range" id="inEvPrice" min="6.5" max="13.0" step="0.25" value="8.5" /></div>
-          <div class="slider-group"><div class="slider-head"><span>ICE Ex-Showroom Price</span><strong id="valIcePrice">₹6.50 Lakh</strong></div><input type="range" id="inIcePrice" min="4.5" max="10.5" step="0.25" value="6.5" /></div>
-          <div class="slider-group"><div class="slider-head"><span>EV Electricity Rate</span><strong id="valElec">₹10 / kWh</strong></div><input type="range" id="inElec" min="6" max="18" step="0.5" value="10" /></div>
-          <div class="slider-group"><div class="slider-head"><span>ICE Fuel Cost per km</span><strong id="valIceFuel">₹5.20 / km</strong></div><input type="range" id="inIceFuel" min="3.5" max="6.8" step="0.1" value="5.2" /></div>
+          <div class="slider-group">
+            <div class="slider-head"><span>Daily Distance</span><strong id="valKm">110 km/day</strong></div>
+            <input type="range" id="inKm" min="50" max="220" step="5" value="110" />
+          </div>
+          <div class="slider-group">
+            <div class="slider-head"><span>EV Ex-Showroom Price</span><strong id="valEvPrice">₹8.50 Lakh</strong></div>
+            <input type="range" id="inEvPrice" min="6.5" max="13.0" step="0.25" value="8.5" />
+          </div>
+          <div class="slider-group">
+            <div class="slider-head"><span>ICE (Diesel/CNG) Ex-Showroom Price</span><strong id="valIcePrice">₹6.50 Lakh</strong></div>
+            <input type="range" id="inIcePrice" min="4.5" max="10.5" step="0.25" value="6.5" />
+          </div>
+          <div class="slider-group">
+            <div class="slider-head"><span>EV Electricity Rate (Depot / Public Mix)</span><strong id="valElec">₹10 / kWh</strong></div>
+            <input type="range" id="inElec" min="6" max="18" step="0.5" value="10" />
+          </div>
+          <div class="slider-group">
+            <div class="slider-head"><span>ICE Fuel Cost per km</span><strong id="valIceFuel">₹5.20 / km</strong></div>
+            <input type="range" id="inIceFuel" min="3.5" max="6.8" step="0.1" value="5.2" />
+          </div>
         </div>
+
         <div class="card" style="display:flex; flex-direction:column; justify-content:space-between;">
           <div>
             <h3>5-Year TCO &amp; Payback Summary</h3>
-            <div class="grid-2" style="gap:0.85rem; margin-top:0.8rem;">
-              <div class="card-alt"><div class="kpi-label">EV Running + Maint.</div><div class="kpi-value ev-text" id="outEvKm">₹1.65 / km</div></div>
-              <div class="card-alt"><div class="kpi-label">ICE Running + Maint.</div><div class="kpi-value ice-text" id="outIceKm">₹6.30 / km</div></div>
-              <div class="card-alt"><div class="kpi-label">Monthly Savings</div><div class="kpi-value blue-text" id="outMonthly">₹13,299</div></div>
-              <div class="card-alt"><div class="kpi-label">Payback Period</div><div class="kpi-value claude-text" id="outPayback">15.0 months</div></div>
+            <p class="kpi-sub" style="margin-bottom:1rem;">Assumes 26 operating days/month, ~0.12 kWh/km EV consumption, and ₹1.10/km ICE maintenance vs. ₹0.45/km EV maintenance.</p>
+            <div class="grid-2" style="gap:0.85rem;">
+              <div class="card-alt">
+                <div class="kpi-label">EV Running + Maint.</div>
+                <div class="kpi-value ev-text" id="outEvKm">₹1.65 / km</div>
+              </div>
+              <div class="card-alt">
+                <div class="kpi-label">ICE Running + Maint.</div>
+                <div class="kpi-value ice-text" id="outIceKm">₹6.30 / km</div>
+              </div>
+              <div class="card-alt">
+                <div class="kpi-label">Monthly Operating Savings</div>
+                <div class="kpi-value blue-text" id="outMonthly">₹13,299</div>
+              </div>
+              <div class="card-alt">
+                <div class="kpi-label">Capex Payback Period</div>
+                <div class="kpi-value purple-text" id="outPayback">15.0 months</div>
+              </div>
             </div>
           </div>
-          <div class="callout callout-claude" id="outNet5Yr" style="margin-top:1rem;"><strong>5-Year Net TCO Advantage (EV):</strong> ₹5.98 Lakh net savings.</div>
+          <div class="callout" id="outNet5Yr" style="margin-top:1rem;">
+            <strong>5-Year Net TCO Advantage (EV):</strong> ₹5.98 Lakh net savings after recovering the ₹2.00 Lakh upfront price premium.
+          </div>
         </div>
       </div>
     </section>
 
-    <footer>Sources: SIAM / ET Auto (9M FY26 SCV), Autocar Professional, FADA / Team-BHP, IMARC Group, MarketDataPulse, TrucksDekho, Truck Junction, MotorBazee, Drivio Trucks, ARAI / ICAT / PCN India Global, SaveLIFE Foundation, Policybazaar / MoRTH V-VMP, Euler Motors, Construction World, Economic Times.</footer>
+    <footer>
+      Sources: SIAM / ET Auto (9M FY26 SCV), Autocar Professional (Jan–Aug 2026 e-CV), FADA / Team-BHP (Nov 2026), IMARC Group, MarketDataPulse, TrucksDekho, Truck Junction, MotorBazee, Drivio Trucks, ARAI / ICAT / PCN India Global, SaveLIFE Foundation, Policybazaar / MoRTH V-VMP, Euler Motors, Construction World, Economic Times.
+    </footer>
   </main>
 
   <script>
+    // Model table filter & search
     const filterBtns = document.querySelectorAll('#modelFilterBtns .btn');
     const searchInput = document.getElementById('modelSearch');
     const rows = document.querySelectorAll('#modelsTable tbody tr');
     let currentFilter = 'all';
+
     function applyTableFilter() {
       const q = searchInput.value.trim().toLowerCase();
       rows.forEach(row => {
-        const fuel = row.dataset.fuel, cls = row.dataset.class, text = row.innerText.toLowerCase();
-        const matchFilter = currentFilter === 'all' || (currentFilter === 'ev' && fuel === 'ev') || (currentFilter === 'ice' && fuel === 'ice') || (currentFilter === 'mini' && cls === 'mini') || (currentFilter === 'pickup' && cls === 'pickup');
-        row.style.display = (matchFilter && (!q || text.includes(q))) ? '' : 'none';
+        const fuel = row.dataset.fuel;
+        const cls = row.dataset.class;
+        const text = row.innerText.toLowerCase();
+        const matchFilter =
+          currentFilter === 'all' ||
+          (currentFilter === 'ev' && fuel === 'ev') ||
+          (currentFilter === 'ice' && fuel === 'ice') ||
+          (currentFilter === 'mini' && cls === 'mini') ||
+          (currentFilter === 'pickup' && cls === 'pickup');
+        const matchSearch = !q || text.includes(q);
+        row.style.display = (matchFilter && matchSearch) ? '' : 'none';
       });
     }
-    filterBtns.forEach(btn => btn.addEventListener('click', () => {
-      filterBtns.forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      currentFilter = btn.dataset.filter;
-      applyTableFilter();
-    }));
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentFilter = btn.dataset.filter;
+        applyTableFilter();
+      });
+    });
     searchInput.addEventListener('input', applyTableFilter);
 
+    // CAPEX tabs
     const capexBtns = document.querySelectorAll('#capexTabs .btn');
     const tabPanels = document.querySelectorAll('.tab-panel');
-    capexBtns.forEach(btn => btn.addEventListener('click', () => {
-      capexBtns.forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      tabPanels.forEach(p => p.classList.remove('active'));
-      document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
-    }));
+    capexBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        capexBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        tabPanels.forEach(p => p.classList.remove('active'));
+        document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+      });
+    });
 
-    const inKm = document.getElementById('inKm'), inEvPrice = document.getElementById('inEvPrice'), inIcePrice = document.getElementById('inIcePrice'), inElec = document.getElementById('inElec'), inIceFuel = document.getElementById('inIceFuel');
+    // TCO Calculator
+    const inKm = document.getElementById('inKm');
+    const inEvPrice = document.getElementById('inEvPrice');
+    const inIcePrice = document.getElementById('inIcePrice');
+    const inElec = document.getElementById('inElec');
+    const inIceFuel = document.getElementById('inIceFuel');
+
     function updateTCO() {
-      const km = +inKm.value, evP = +inEvPrice.value, iceP = +inIcePrice.value, elec = +inElec.value, iceF = +inIceFuel.value;
+      const km = parseFloat(inKm.value);
+      const evP = parseFloat(inEvPrice.value);
+      const iceP = parseFloat(inIcePrice.value);
+      const elec = parseFloat(inElec.value);
+      const iceF = parseFloat(inIceFuel.value);
+
       document.getElementById('valKm').textContent = km + ' km/day';
       document.getElementById('valEvPrice').textContent = '₹' + evP.toFixed(2) + ' Lakh';
       document.getElementById('valIcePrice').textContent = '₹' + iceP.toFixed(2) + ' Lakh';
       document.getElementById('valElec').textContent = '₹' + elec.toFixed(1) + ' / kWh';
       document.getElementById('valIceFuel').textContent = '₹' + iceF.toFixed(2) + ' / km';
-      const evPerKm = (0.12 * elec) + 0.45, icePerKm = iceF + 1.10;
-      const monthlySavings = (icePerKm - evPerKm) * km * 26;
+
+      const evPerKm = (0.12 * elec) + 0.45;
+      const icePerKm = iceF + 1.10;
+      const monthlyKm = km * 26;
+      const monthlySavings = (icePerKm - evPerKm) * monthlyKm;
       const capexDiff = (evP - iceP) * 100000;
       const paybackMonths = monthlySavings > 0 ? Math.max(0, capexDiff / monthlySavings) : 999;
       const net5Yr = ((monthlySavings * 60) - capexDiff) / 100000;
+
       document.getElementById('outEvKm').textContent = '₹' + evPerKm.toFixed(2) + ' / km';
       document.getElementById('outIceKm').textContent = '₹' + icePerKm.toFixed(2) + ' / km';
       document.getElementById('outMonthly').textContent = '₹' + Math.round(monthlySavings).toLocaleString('en-IN');
       document.getElementById('outPayback').textContent = paybackMonths >= 120 ? '>10 yrs' : paybackMonths.toFixed(1) + ' months';
-      document.getElementById('outNet5Yr').innerHTML = `<strong>5-Year Net TCO Advantage (EV):</strong> ₹${net5Yr.toFixed(2)} Lakh net savings after recovering the ₹${(evP - iceP).toFixed(2)} Lakh upfront price difference.`;
+      document.getElementById('outNet5Yr').innerHTML =
+        `<strong>5-Year Net TCO Advantage (EV):</strong> ₹${net5Yr.toFixed(2)} Lakh net savings after recovering the ₹${((evP - iceP)).toFixed(2)} Lakh upfront price difference.`;
     }
+
     [inKm, inEvPrice, inIcePrice, inElec, inIceFuel].forEach(el => el.addEventListener('input', updateTCO));
     updateTCO();
   </script>
