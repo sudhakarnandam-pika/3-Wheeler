@@ -18,8 +18,10 @@
       --accent-ice-soft: rgba(180, 83, 9, 0.10);
       --accent-blue: #1D4ED8;
       --accent-blue-soft: rgba(29, 78, 216, 0.10);
+      --accent-purple: #D97757;
+      --accent-purple-soft: rgba(217, 119, 87, 0.12);
       --radius: 14px;
-      --shadow: 0 4px 20px rgba(31, 30, 29, 0.05);
+      --shadow: 0 4px 20px rgba(31, 30, 29, 0.06);
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -82,7 +84,7 @@
     }
     .nav-links a:hover {
       color: var(--text);
-      background: rgba(31,30,29,0.06);
+      background: rgba(31, 30, 29, 0.06);
       text-decoration: none;
     }
 
@@ -141,6 +143,7 @@
     .ev-text { color: var(--accent-ev); }
     .ice-text { color: var(--accent-ice); }
     .blue-text { color: var(--accent-blue); }
+    .purple-text { color: var(--accent-purple); }
 
     section {
       margin-top: 3rem;
@@ -154,7 +157,7 @@
     .section-desc {
       color: var(--text-muted);
       margin-bottom: 1.35rem;
-      max-width: 820px;
+      max-width: 860px;
       font-size: 0.96rem;
     }
 
@@ -168,6 +171,11 @@
       grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
       gap: 1.15rem;
     }
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.15rem;
+    }
     .card {
       background: var(--bg-card);
       border: 1px solid var(--border);
@@ -176,11 +184,12 @@
       box-shadow: var(--shadow);
     }
     .card h3 {
-      font-size: 1.1rem;
+      font-size: 1.05rem;
       margin-bottom: 0.65rem;
       display: flex;
       align-items: center;
       gap: 0.5rem;
+      flex-wrap: wrap;
     }
     .badge {
       font-size: 0.72rem;
@@ -193,12 +202,13 @@
     .badge-ev { background: var(--accent-ev-soft); color: var(--accent-ev); }
     .badge-ice { background: var(--accent-ice-soft); color: var(--accent-ice); }
     .badge-blue { background: var(--accent-blue-soft); color: var(--accent-blue); }
+    .badge-purple { background: var(--accent-purple-soft); color: var(--accent-purple); }
 
     ul.clean { list-style: none; display: flex; flex-direction: column; gap: 0.6rem; }
     ul.clean li {
       position: relative;
       padding-left: 1.1rem;
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       color: var(--text-muted);
     }
     ul.clean li::before {
@@ -225,6 +235,7 @@
       border-radius: 10px;
       padding: 0.25rem;
       gap: 0.25rem;
+      flex-wrap: wrap;
     }
     .btn-tab {
       background: transparent;
@@ -300,7 +311,7 @@
     .hbar-list { display: flex; flex-direction: column; gap: 0.75rem; }
     .hbar-row {
       display: grid;
-      grid-template-columns: 145px 1fr 90px;
+      grid-template-columns: 175px 1fr 110px;
       align-items: center;
       gap: 0.85rem;
       font-size: 0.85rem;
@@ -308,7 +319,7 @@
     .hbar-label { color: var(--text); font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     .hbar-track {
       height: 22px;
-      background: rgba(31,30,29,0.06);
+      background: rgba(31, 30, 29, 0.06);
       border-radius: 6px;
       overflow: hidden;
       position: relative;
@@ -397,9 +408,13 @@
         <a href="#specs">Specs &amp; Models</a>
         <a href="#features">Customer Features</a>
         <a href="#demand">10-Year Demand</a>
-        <a href="#startup">Startup &amp; Capex</a>
+        <a href="#startup">CAPEX &amp; Validation</a>
+        <a href="#benchmarks">EV Startup Funding</a>
+        <a href="#bom">BOM Cost</a>
         <a href="#optimal">Optimal EV Spec</a>
         <a href="#demographics">Lifespan &amp; Age</a>
+        <a href="#autonomy">Autonomy &amp; S-Curves</a>
+        <a href="#fleetdata">LiDAR/Radar/Vision Data</a>
         <a href="#tco">TCO Calculator</a>
       </div>
     </div>
@@ -410,7 +425,7 @@
       <span class="eyebrow">India L5N Cargo Market Report • 2026–2036</span>
       <h1>The Electric Inflection in India’s 3-Wheeler Cargo Market</h1>
       <p class="hero-sub">
-        Electric powertrains captured <strong>~61% of L5 cargo three-wheeler sales in H1 2026</strong>, fueled by a 60–75% running-cost advantage over CNG and diesel. Explore powertrain leaders, model-level specs, 10-year demand, startup capex &amp; validation gates, and interactive TCO economics.
+        Electric powertrains captured <strong>~61% of L5 cargo three-wheeler sales in H1 2026</strong>, fueled by a 60–75% running-cost advantage over CNG and diesel. Explore powertrain leaders, model-level specs, 10-year demand, greenfield/brownfield/contract manufacturing CAPEX, validation gates, and real-world EV startup funding benchmarks.
       </p>
 
       <div class="kpi-grid">
@@ -554,35 +569,232 @@
     </section>
 
     <section id="startup">
-      <h2>Startup Penetration Assessment &amp; Investment Gate</h2>
+      <h2>Startup Penetration, Manufacturing CAPEX &amp; Validation Costs</h2>
       <p class="section-desc">
-        <strong>Verdict: Viable only with a B2B or application-specific wedge—not as a generic retail brand.</strong> Incumbents control ~95% NBFC financing tie-ups and nationwide spares, making me-too retail entry capital-destructive.
+        <strong>Verdict: Viable only with a B2B or application-specific wedge—not as a generic retail brand.</strong> Compare Greenfield, Brownfield, and Contract Manufacturing entry models alongside Pre-SOP Prototype, Design Validation, and Process Validation gates.
       </p>
+
+      <div class="grid-3" style="margin-bottom: 1.25rem;">
+        <div class="card">
+          <h3><span class="badge badge-ev">Greenfield CAPEX</span> 5k–10k Units/Yr</h3>
+          <ul class="clean">
+            <li><strong>Total Greenfield Plant:</strong> <strong>₹25–55 Crore</strong> to start (vs. ₹50–300 Cr for 20k–200k/yr full-scale plants; 12–15 mo buildout).</li>
+            <li><strong>Land, PEB Shed &amp; Utilities:</strong> ₹8–18 Cr (1–2 acre industrial plot, substation, EIA Cat B1 &amp; fire clearances).</li>
+            <li><strong>Weld &amp; Compact Paint Line:</strong> ₹6–14 Cr (semi-auto BIW jigs, MIG/spot welding, powder/liquid coat).</li>
+            <li><strong>Assembly, EOL &amp; Pack Line:</strong> ₹5–11 Cr + <strong>₹3–8 Cr</strong> hard tooling + <strong>₹4–8 Cr</strong> working capital.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3><span class="badge badge-blue">Brownfield CAPEX</span> 5k–10k Units/Yr</h3>
+          <ul class="clean">
+            <li><strong>Total Brownfield Setup:</strong> <strong>₹10–25 Crore</strong> to start (6–9 months setup by leasing a 25k–40k sq. ft. ready shed).</li>
+            <li><strong>Time &amp; Land Savings:</strong> Eliminates ₹8–18 Cr land/civil outlay and 6–9 months of EIA/site gestation.</li>
+            <li><strong>Shed Fit-Out &amp; Utilities:</strong> ₹1.5–3.5 Cr (epoxy flooring, power upgrade, compressed air, fire NOC).</li>
+            <li><strong>Assembly, Weld Jigs &amp; Tooling:</strong> ₹4–9 Cr line/EOL equipment + ₹3–8 Cr hard tooling + ₹3–6 Cr working capital.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3><span class="badge badge-ice">Contract Mfg / CKD</span> 5k–10k Units/Yr</h3>
+          <ul class="clean">
+            <li><strong>Total Asset-Light CAPEX:</strong> <strong>₹5–15 Crore</strong> to start (IMARC cites ₹5 Cr minimum for kit assembly; 3–6 mo launch).</li>
+            <li><strong>What You Own:</strong> Vehicle IP, chassis/BMS design, telematics, and dedicated <strong>hard tooling/moulds (₹3–8 Cr)</strong>.</li>
+            <li><strong>Validation &amp; CKD Buffer:</strong> ₹2–5 Cr homologation/validation + ₹2–5 Cr initial CKD kit working capital.</li>
+            <li><strong>Variable OpEx Model:</strong> Pays contract OEM a <strong>₹12,000–₹25,000/unit</strong> conversion fee instead of fixed plant overhead.</li>
+          </ul>
+        </div>
+      </div>
+
+
+      <div class="table-wrap" style="margin-bottom: 1.25rem;">
+        <table>
+          <thead>
+            <tr>
+              <th>Entry Model (5,000–10,000 Units/Yr)</th>
+              <th>Total CAPEX</th>
+              <th>Time to SOP</th>
+              <th>Conversion / Fixed Cost</th>
+              <th>Best For</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Greenfield Plant</strong></td>
+              <td><strong>₹25–55 Crore</strong></td>
+              <td>12–15 months</td>
+              <td>High fixed overhead; lowest unit cost at scale</td>
+              <td>Well-funded OEMs targeting 20k+ unit Phase-2 expansion</td>
+            </tr>
+            <tr>
+              <td><strong>Brownfield Plant</strong></td>
+              <td><strong>₹10–25 Crore</strong></td>
+              <td>6–9 months</td>
+              <td>Moderate lease + line OpEx; full quality/CoP control</td>
+              <td>Series A/B startups balancing speed &amp; PM E-DRIVE DVA</td>
+            </tr>
+            <tr>
+              <td><strong>Contract Manufacturing (CKD)</strong></td>
+              <td><strong>₹5–15 Crore</strong></td>
+              <td>3–6 months</td>
+              <td>Variable ₹12k–₹25k/unit fee; minimal fixed overhead</td>
+              <td>Seed/pilot-stage startups validating B2B fleet demand first</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
       <div class="grid-3">
         <div class="card">
-          <h3>1. Winning Startup Wedges</h3>
+          <h3><span class="badge badge-blue">Prototype Cost</span> Alpha &amp; Beta Mules</h3>
           <ul class="clean">
-            <li><strong>B2B Fleet-First GTM:</strong> Sell directly to 3PLs and quick-commerce DSPs in 2–3 metro hubs before building retail dealers.</li>
-            <li><strong>Niche Configurations:</strong> Refrigerated/cold-chain 3Ws, 750+ kg heavy urban haulers, or swappable BaaS models.</li>
-            <li><strong>Asset-Light Assembly:</strong> Use contract manufacturing initially while owning chassis, BMS, and telematics IP.</li>
+            <li><strong>Total Prototype Gate:</strong> <strong>₹0.5–1.5 Crore</strong> for 5–15 engineering mules before hard tooling.</li>
+            <li><strong>Per-Unit Mule Cost:</strong> ~<strong>₹8–12 Lakh</strong> per hand-built unit (soft tooling, CNC brackets, custom harnesses, sample LFP packs).</li>
+            <li><strong>Body Variants:</strong> Fabrication of 140/170 cu. ft. closed box and flat-deck test bodies.</li>
           </ul>
         </div>
+
         <div class="card">
-          <h3>2. Pre-SOP Validation &amp; Tooling</h3>
+          <h3><span class="badge badge-purple">Design Validation</span> DVP&amp;R &amp; ARAI</h3>
           <ul class="clean">
-            <li><strong>CAD / CAE Simulation:</strong> ₹0.5–1.5 Cr (cuts physical prototype loops by 30–50%).</li>
-            <li><strong>Alpha/Beta Prototypes (5–15 units):</strong> ₹0.5–1.5 Cr (~₹8–12L per mule).</li>
-            <li><strong>DVP&amp;R Durability Testing:</strong> ₹1.0–2.5 Cr (Belgian-pavé, thermal, IP67).</li>
-            <li><strong>ARAI / iCAT Homologation:</strong> ₹5–25L testing fees (6–12 mo, AIS-156/038) + ₹15–30L variant re-tests.</li>
-            <li><strong>Production Hard Tooling:</strong> ₹3–8 Cr (dies, jigs, FRP/sheet-metal moulds).</li>
+            <li><strong>Total Design Validation:</strong> <strong>₹1.8–4.5 Crore</strong> across digital, track, and regulatory gates.</li>
+            <li><strong>CAD / CAE / FEA Simulation:</strong> ₹0.5–1.5 Cr (reduces physical prototype iterations by 30–50%).</li>
+            <li><strong>Physical DVP&amp;R Testing:</strong> ₹1.0–2.5 Cr (Belgian-pavé durability, fatigue, thermal abuse, IP67 water-wading).</li>
+            <li><strong>ARAI / iCAT Homologation:</strong> ₹5–25 Lakh base fees (6–12 mo, AIS-156 &amp; AIS-038) + ₹15–30 Lakh variant re-tests.</li>
           </ul>
         </div>
+
         <div class="card">
-          <h3>3. Total Capital Required</h3>
+          <h3><span class="badge badge-ice">Process Validation</span> PVP&amp;R &amp; CoP</h3>
           <ul class="clean">
-            <li><strong>Pre-SOP Engineering Gate:</strong> <strong>₹5–14 Crore</strong> before mass production begins.</li>
-            <li><strong>Asset-Light / Kit Assembly (5k–10k/yr):</strong> <strong>₹5–15 Crore</strong> initial setup.</li>
-            <li><strong>Full-Scale L5 EV Plant (20k–50k+/yr):</strong> <strong>₹50–150+ Crore</strong> (industry range ₹50–300 Cr for PM E-DRIVE 50% DVA compliance).</li>
+            <li><strong>Total Process Validation:</strong> <strong>₹2.2–5.9 Crore</strong> to qualify the factory line for SOP.</li>
+            <li><strong>Pilot Run (20–50 Pre-Series):</strong> ₹1.0–2.5 Cr off production tooling for takt-time &amp; line balancing.</li>
+            <li><strong>PPAP &amp; Metrology Lab:</strong> ₹1.0–3.0 Cr (CMM, gauges, incoming cell/motor test rigs, torque audits).</li>
+            <li><strong>Conformity of Production (CoP):</strong> ₹15–40 Lakh for MoRTH/ARAI vehicle &amp; traction-battery CoP + PM E-DRIVE 50% DVA audits.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="chart-box">
+        <div class="chart-header">
+          <div>
+            <div class="chart-title">Capital Allocation Comparison (Mid-Point Estimates, ₹ Crore)</div>
+            <div class="chart-sub">Compare Pre-SOP Validation Gate vs. Greenfield, Brownfield, and Contract Manufacturing setups</div>
+          </div>
+          <div class="btn-group" id="capexTabs">
+            <button class="btn-tab active" data-capex="presop">Pre-SOP Gate (₹ Cr)</button>
+            <button class="btn-tab" data-capex="greenfield">Greenfield (₹ Cr)</button>
+            <button class="btn-tab" data-capex="brownfield">Brownfield (₹ Cr)</button>
+            <button class="btn-tab" data-capex="contract">Contract Mfg (₹ Cr)</button>
+          </div>
+        </div>
+        <div class="hbar-list" id="capexBarChart"></div>
+      </div>
+    </section>
+
+    <section id="benchmarks">
+      <h2>Real-World EV 3-Wheeler Startup &amp; OEM Investment Benchmarks</h2>
+      <p class="section-desc">
+        Historical fundraising and CAPEX deployments from Indian electric 3-wheeler leaders show how startups bridge from initial prototype capital to mass production.
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Company</th>
+              <th>Initial / Early Funding</th>
+              <th>Scale-Up &amp; Recent Funding</th>
+              <th>Manufacturing &amp; Commercial Footprint</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Euler Motors</strong><br><span style="font-size:0.78rem;color:var(--text-muted);">Founded 2018</span></td>
+              <td><strong>~₹15 Cr ($2.2M)</strong> Pre-Series A (2018–19) for prototype, 50/mo Faridabad line &amp; 1,000-unit order book; <strong>₹50 Cr</strong> Series A (2020–21).</td>
+              <td><strong>~₹1,900 Cr (~$229M)</strong> total raised incl. debt (GIC, Hero MotoCorp ₹735 Cr total, Lightrock ₹437.5 Cr Series E in Mar 2026).</td>
+              <td><strong>36,000 units/yr</strong> Palwal plant; ₹402 Cr FY26 revenue; 7,576 vehicles sold in FY26; 80 showrooms across 60 cities.</td>
+            </tr>
+            <tr>
+              <td><strong>Altigreen Propulsion</strong><br><span style="font-size:0.78rem;color:var(--text-muted);">Bengaluru</span></td>
+              <td>Bootstrapped / early R&amp;D (~8 yrs) building indigenous drivetrain IP &amp; 29 global patents prior to institutional scale-up.</td>
+              <td><strong>₹300 Cr ($40M) Series A</strong> (Feb 2022) led by Sixth Sense Ventures &amp; <strong>Reliance New Energy (₹50.16 Cr)</strong>.</td>
+              <td>Bengaluru manufacturing &amp; pan-India B2C/fleet dealership expansion for neEV L5N cargo line.</td>
+            </tr>
+            <tr>
+              <td><strong>Omega Seiki Mobility (OSM)</strong><br><span style="font-size:0.78rem;color:var(--text-muted);">Anglian Omega Group</span></td>
+              <td>Incubated within Anglian Omega Group’s auto-component manufacturing ecosystem (lowering initial greenfield burden).</td>
+              <td><strong>₹100 Cr</strong> fresh institutional/family-office raise (2026) to accelerate retail &amp; cargo scale-up.</td>
+              <td>150 touchpoints nationwide (expanding to 250 by FY28) across Rage+ cargo and Stream passenger EVs.</td>
+            </tr>
+            <tr>
+              <td><strong>Mahindra Last Mile Mobility</strong><br><span style="font-size:0.78rem;color:var(--text-muted);">Incumbent Subsidiary</span></td>
+              <td>Leveraged parent Mahindra &amp; Mahindra’s existing Zaheerabad, Haridwar &amp; Bengaluru 3W lines before dedicated EV spin-out.</td>
+              <td><strong>₹300 Cr</strong> first-tranche investment secured (Nov 2026) alongside IFC/Temasek institutional backing.</td>
+              <td>#1 e-3W OEM (101,873 units in FY26; &gt;3.4 lakh cumulative EVs sold) with deep NBFC &amp; dealer reach.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+
+    <section id="bom">
+      <h2>Estimated BOM Cost Breakdown (Euler HiLoad EV Class)</h2>
+      <p class="section-desc">
+        Engineering estimate at <strong>5,000–10,000 units/year</strong> procurement scale for a heavy-duty L5N loader (1,495 kg GVW, 12.5–13.4 kWh liquid-cooled LFP pack, 11.7 kW / 88.55 Nm PMSM motor, 170 cu. ft. cargo box), anchored to <a href="https://omdia.tech.informa.com/om144084/indias-electric-two-wheelerthree-wheeler-market-2025-oems-channel-leverage-and-supply-chain-localization-drive-structural-shifts" target="_blank">Omdia’s 35–45% battery BOM benchmark</a> and <a href="https://entrackr.com/fintrackr/euler-motors-revenue-doubles-to-rs-402-cr-in-fy26-losses-jump-20-12000698" target="_blank">Euler Motors’ FY26 RoC financials</a> (₹356 Cr material cost across 7,576 vehicles).
+      </p>
+
+      <div class="grid-2">
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Subsystem (HiLoad-Class Spec)</th>
+                <th>Est. Cost (₹)</th>
+                <th>Share of BOM</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Liquid-Cooled LFP Battery Pack</strong><br><span style="font-size:0.78rem;color:var(--text-muted);">12.5–13.4 kWh, smart BMS, thermal loop</span></td>
+                <td><strong>₹1.30–₹1.55 L</strong></td>
+                <td>~42%</td>
+              </tr>
+              <tr>
+                <td><strong>Chassis, Cabin BIW &amp; 170 cu. ft. Box</strong><br><span style="font-size:0.78rem;color:var(--text-muted);">Heavy-duty 1,495 kg GVW frame &amp; load body</span></td>
+                <td><strong>₹50,000–₹65,000</strong></td>
+                <td>~17%</td>
+              </tr>
+              <tr>
+                <td><strong>Traction Motor, MCU &amp; Gearbox</strong><br><span style="font-size:0.78rem;color:var(--text-muted);">11.7 kW PMSM (88.55 Nm) + differential</span></td>
+                <td><strong>₹45,000–₹55,000</strong></td>
+                <td>~15%</td>
+              </tr>
+              <tr>
+                <td><strong>Suspension, Brakes, Tyres &amp; Trim</strong><br><span style="font-size:0.78rem;color:var(--text-muted);">Leaf/coil springs, hydraulic drums, cluster, seats</span></td>
+                <td><strong>₹35,000–₹45,000</strong></td>
+                <td>~12%</td>
+              </tr>
+              <tr>
+                <td><strong>Power Electronics &amp; Telematics</strong><br><span style="font-size:0.78rem;color:var(--text-muted);">On-board charger, DC-DC, HV harness, IoT/VCU</span></td>
+                <td><strong>₹25,000–₹32,000</strong></td>
+                <td>~9%</td>
+              </tr>
+              <tr style="background:rgba(16,185,129,0.08);">
+                <td><strong>Total Estimated BOM (5k–10k/yr)</strong><br><span style="font-size:0.78rem;color:var(--text-muted);">Excl. conversion (₹12k–25k), warranty, freight &amp; dealer margin</span></td>
+                <td><strong class="ev-text">₹2.85–₹3.52 L</strong></td>
+                <td><strong>100%</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="card">
+          <h3>BOM Cost Share &amp; Unit Economics</h3>
+          <div class="hbar-list" id="bomBarChart" style="margin-top: 0.75rem;"></div>
+          <ul class="clean" style="margin-top: 1.1rem;">
+            <li><strong>Ex-Showroom Price vs. BOM:</strong> Against an ex-showroom price of <strong>₹3.94–₹4.32 Lakh</strong>, a ~₹3.20 L mid-point BOM leaves ~₹74k–₹1.12 L to cover assembly conversion, dealer margin, freight, and 5-year warranty reserves.</li>
+            <li><strong>Scale Leverage:</strong> At 25k+ units/yr and higher cell/magnet localization, BOM typically drops 10–15% (₹30k–₹45k/vehicle).</li>
           </ul>
         </div>
       </div>
@@ -632,6 +844,118 @@
           <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.85rem;">
             Core 31–40 and 41–50 cohorts anchor NBFC-financed owner-operators, while 21–30 drivers lead quick-commerce fleet hiring.
           </p>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="autonomy">
+      <h2>Full Autonomy Trend in Indian Cargo (2026–2036)</h2>
+      <p class="section-desc">
+        Unlike Western markets where high driver wages drive autonomous last-mile delivery, <strong>open-road full L4/L5 autonomy for 3-wheeler cargo in India will remain negligible (&lt;1%) through 2036</strong>. Instead, Indian cargo autonomy is bifurcating into <strong>closed-campus industrial L4</strong> and <strong>ADAS-assisted public-road fleets</strong>.
+      </p>
+
+      <div class="grid-3" style="margin-bottom: 1.25rem;">
+        <div class="card">
+          <h3><span class="badge badge-ev">2026–2029</span> Closed-Campus L4</h3>
+          <ul class="clean">
+            <li><strong>Where It Scales:</strong> Private factories, automotive plants, warehouses, mines, and ports (exempt from MoRTH public-road licensing).</li>
+            <li><strong>Indian Pioneers:</strong> Vision/LiDAR autonomous tuggers and pods (e.g., <strong>Minus Zero’s zPod</strong>, industrial AMR fleets) replacing manual yard tow-tractors.</li>
+            <li><strong>Estimated Share:</strong> <strong>&lt;1%</strong> of overall cargo vehicles; concentrated in Tier-1 manufacturing &amp; MMLPs.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3><span class="badge badge-blue">2030–2033</span> Geofenced Hubs &amp; ADAS</h3>
+          <ul class="clean">
+            <li><strong>Public-Road Cargo (L5N):</strong> Shifts to <strong>L1/L2 safety &amp; telematics</strong> (360° cameras, blind-spot alerts, DMS, speed governors) rather than driverless operation.</li>
+            <li><strong>Hub-to-Hub Freight:</strong> Dedicated expressway corridors &amp; port-to-ICD shuttles pilot L4 trucking (with safety drivers) as ECU compute scales.</li>
+            <li><strong>Estimated Share:</strong> <strong>2–5%</strong> in organized yard/port/corridor freight; 0% driverless 3W on city streets.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3><span class="badge badge-purple">2034–2036+</span> Selective L4 Freight</h3>
+          <ul class="clean">
+            <li><strong>Economic Reality:</strong> An L4 sensor/compute stack adds ~₹3–5+ Lakh to a ₹3.8L 3-wheeler—exceeding 1.5–2 years of an Indian driver’s wage (~₹18k–22k/mo).</li>
+            <li><strong>Regulatory Gate:</strong> MoRTH / CMVR frameworks require licensed human drivers on public roads; regulatory reform favors controlled corridors first.</li>
+            <li><strong>Estimated Share:</strong> <strong>5–10%+</strong> in closed industrial/port logistics &amp; hub-to-hub trucks; <strong>&lt;1%</strong> for open-road L5N 3Ws.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Why 3-Wheeler Cargo Remains Human-Driven While Industrial Yards Automate</h3>
+        <div class="grid-2" style="margin-top:0.5rem;">
+          <ul class="clean">
+            <li><strong>Unit Economics Mismatch:</strong> On a ₹3.6–4.3L L5N 3-wheeler, adding redundant LiDAR, 2,000-TOPS compute, and drive-by-wire actuators nearly doubles vehicle CAPEX—making ROI negative compared to low-cost Indian gig labor.</li>
+            <li><strong>Unstructured Last-Mile Chaos:</strong> Narrow urban lanes, unmapped loading zones, and manual doorstep parcel handoff (cash-on-delivery, stairs, shopkeepers) still require a human operator.</li>
+          </ul>
+          <ul class="clean">
+            <li><strong>Where Autonomy Wins in India:</strong> Multi-shift <strong>24×7 captive yards, ports, and Multi-Modal Logistics Parks (MMLPs)</strong> where predictable routes and 3-shift labor savings amortize L4 hardware in 18–24 months.</li>
+            <li><strong>Startup Takeaway:</strong> For an L5N 3W startup today, invest in <strong>drive-by-wire readiness, VCU telematics, and driver-assist safety</strong>—not expensive L4/L5 autonomous hardware.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="chart-box" style="margin-top: 1.25rem;">
+        <div class="chart-header">
+          <div>
+            <div class="chart-title">Technology Adoption S-Curves in India: EV Cargo vs. Cargo Autonomy (2018–2040)</div>
+            <div class="chart-sub">EV L5N Cargo is at its steep 61% inflection in 2026; Cargo Autonomy (closed-yard L4 &amp; corridor freight) lags by ~10–12 years</div>
+          </div>
+        </div>
+        <div class="svg-wrap" id="sCurveChart"></div>
+        <div style="display:flex;gap:1.5rem;flex-wrap:wrap;margin-top:0.65rem;font-size:0.82rem;color:var(--text-muted);">
+          <span><strong style="color:#0F766E;">━━ EV L5N Cargo Share (%)</strong> (2026: ~61% inflection → 2036: ~92% saturation)</span>
+          <span><strong style="color:#D97757;">━━ Cargo Autonomy Share (%)</strong> (2026: &lt;1% closed-yard pilots → 2036: ~12% organized yards/corridors)</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="fleetdata">
+      <h2>Fleet Opportunity: LiDAR, Radar &amp; Vision Data Collection</h2>
+      <p class="section-desc">
+        Because commercial 3-wheeler cargo fleets log <strong>80–120+ km/day (25,000–35,000+ km/year)</strong> in India’s unstructured mixed traffic, a 3W OEM or fleet operator can turn vehicles into a high-margin <strong>embodied AI data engine</strong>—using a tiered sensor architecture that pays for itself before full autonomy arrives.
+      </p>
+
+      <div class="grid-3" style="margin-bottom: 1.25rem;">
+        <div class="card">
+          <h3><span class="badge badge-ev">Tier 1 • 100% Fleet</span> Vision + IMU</h3>
+          <ul class="clean">
+            <li><strong>Sensor Stack:</strong> Dual/stereo dashcam + IMU + 4G/5G edge telematics.</li>
+            <li><strong>Add-On BOM:</strong> <strong>₹8,000–₹18,000 / vehicle</strong>.</li>
+            <li><strong>Immediate ROI:</strong> Pays for itself via driver coaching, accident/theft video proof, and lower fleet insurance—while streaming rare Indian edge-case video.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3><span class="badge badge-blue">Tier 2 • 10–20% Fleet</span> Vision + 4D Radar</h3>
+          <ul class="clean">
+            <li><strong>Sensor Stack:</strong> Multi-cam + 77 GHz Radar for depth &amp; velocity tracking.</li>
+            <li><strong>Add-On BOM:</strong> <strong>₹25,000–₹45,000 / vehicle</strong>.</li>
+            <li><strong>Strategic Value:</strong> Captures all-weather ground truth through monsoon rain, dust, glare, and unlit night roads where cameras alone degrade.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3><span class="badge badge-purple">Tier 3 • 1–2% Fleet</span> LiDAR Ground Truth</h3>
+          <ul class="clean">
+            <li><strong>Sensor Stack:</strong> Solid-state/spinning LiDAR + 4D Radar + 360° Vision + RTK-GPS.</li>
+            <li><strong>Add-On BOM:</strong> <strong>₹1.5–₹3.0 Lakh / vehicle</strong>.</li>
+            <li><strong>Strategic Value:</strong> 10–20 "golden" vehicles rotating across metro hubs generate 3D point clouds to auto-label the entire Tier 1 vision fleet.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>3 Ways a 3W Cargo Fleet Monetizes Sensor Data</h3>
+        <div class="grid-3" style="margin-top:0.5rem;">
+          <ul class="clean">
+            <li><strong>1. L1/L2 ADAS &amp; Insurance Savings:</strong> Real-time forward-collision, blind-spot, and driver-fatigue alerts cut urban fleet downtime and claims.</li>
+          </ul>
+          <ul class="clean">
+            <li><strong>2. Licensing Unstructured Traffic Datasets:</strong> Global &amp; Indian ADAS/robotics firms pay for curated 3D corner cases (rickshaws, pedestrians, cattle, monsoon).</li>
+          </ul>
+          <ul class="clean">
+            <li><strong>3. Hyperlocal Map &amp; Curb Intelligence:</strong> Automated pothole detection, loading-bay availability, and dark-store route optimization.</li>
+          </ul>
         </div>
       </div>
     </section>
@@ -691,11 +1015,17 @@
         <a href="https://evstory.in/electric-commercial-vehicles-in-india/" target="_blank">EVStory (H1 2026 e-CV)</a>
         <a href="https://www.expertmarketresearch.com/reports/india-electric-three-wheeler-market" target="_blank">Expert Market Research</a>
         <a href="https://www.imarcgroup.com/india-electric-three-wheeler-market" target="_blank">IMARC Group (e-3W)</a>
+        <a href="https://www.imarcengineering.com/blog/how-to-set-up-an-electric-vehicle-manufacturing-plant-in-india" target="_blank">IMARC Engineering (Plant CAPEX)</a>
         <a href="https://trucks.cardekho.com/en/news/detail/brand-wise-indian-3-wheeler-market-in-august-2026-by-fada-bajaj-auto-tops-with-35-amp%3B-mahindra-follo-3906.html" target="_blank">FADA / TrucksDekho (Aug 2026)</a>
         <a href="https://www.cmv360.com/articles/best-electric-cargo-3-wheelers-in-india-2026-for-delivery-business" target="_blank">CMV360 (2026 EV Cargo)</a>
-        <a href="https://trucks.tractorjunction.com/en/euler-truck/hiload-ev-x" target="_blank">Truck Junction (Euler HiLoad)</a>
-        <a href="https://treelife.in/legal/set-up-ev-manufacturing-in-india/" target="_blank">Treelife (EV Plant Capex)</a>
+        <a href="https://treelife.in/legal/set-up-ev-manufacturing-in-india/" target="_blank">Treelife (EV Plant Setup)</a>
         <a href="https://www.incorpx.io/blog/ev-startup-registration-india-subsidies-2026" target="_blank">IncorpX (ARAI/iCAT)</a>
+        <a href="https://www.araiindia.com/wp-content/uploads/2026/09/01_Annual-Report-English.pdf" target="_blank">ARAI Annual Report (CoP)</a>
+        <a href="https://mobilitymakers.co/mobility-funding-2026/euler-motors/" target="_blank">Mobility Makers (Euler Funding)</a>
+        <a href="https://entrackr.com/decoding/euler-motors-founders-stake-falls-to-single-digits-after-fresh-funding-11728013" target="_blank">Entrackr (Euler Series E)</a>
+        <a href="https://www.vccircle.com/altigreen-raises-40-mn-led-by-sixth-sense-ventures-ril-other-investors" target="_blank">VCCircle (Altigreen Series A)</a>
+        <a href="https://evreporter.com/wp-content/uploads/2026/09/EVreporter-Sep-2026-Magazine.pdf" target="_blank">EVreporter (OSM Funding)</a>
+        <a href="https://www.projectstoday.ai/our-news/mahindra-last-mile-mobility-secures-first-tranche-of-rs-300-cr-investment" target="_blank">Projects Today (MLMML)</a>
         <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12788534/" target="_blank">PMC Driver Age Study</a>
         <a href="https://www.team-bhp.com/news/vehicle-scrappage-policy-india-everything-you-need-know" target="_blank">Team-BHP (Scrappage Policy)</a>
       </div>
@@ -799,6 +1129,53 @@
       });
     });
 
+    const capexData = {
+      presop: [
+        { label: "Hard Tooling & Dies", val: 5.5, range: "₹3.0–8.0 Cr", color: "var(--accent-ev)" },
+        { label: "Process Validation (PVP)", val: 4.0, range: "₹2.2–5.9 Cr", color: "var(--accent-ice)" },
+        { label: "Design Validation (DVP)", val: 3.1, range: "₹1.8–4.5 Cr", color: "var(--accent-purple)" },
+        { label: "Prototypes (5–15 Mules)", val: 1.0, range: "₹0.5–1.5 Cr", color: "var(--accent-blue)" }
+      ],
+      greenfield: [
+        { label: "Land, Shed & Utilities", val: 13.0, range: "₹8–18 Cr", color: "var(--accent-blue)" },
+        { label: "Weld & Compact Paint", val: 10.0, range: "₹6–14 Cr", color: "var(--accent-ev)" },
+        { label: "Assembly, EOL & Packs", val: 8.0, range: "₹5–11 Cr", color: "var(--accent-purple)" },
+        { label: "Working Cap & Spares", val: 6.0, range: "₹4–8 Cr", color: "var(--accent-ice)" },
+        { label: "Hard Tooling & Moulds", val: 5.5, range: "₹3–8 Cr", color: "var(--accent-ev)" }
+      ],
+      brownfield: [
+        { label: "Assembly, Weld & EOL", val: 6.5, range: "₹4–9 Cr", color: "var(--accent-ev)" },
+        { label: "Hard Tooling & Moulds", val: 5.5, range: "₹3–8 Cr", color: "var(--accent-purple)" },
+        { label: "Working Cap & CKD Buffer", val: 4.5, range: "₹3–6 Cr", color: "var(--accent-ice)" },
+        { label: "Shed Fit-Out & Utilities", val: 2.5, range: "₹1.5–3.5 Cr", color: "var(--accent-blue)" }
+      ],
+      contract: [
+        { label: "Hard Tooling & Moulds", val: 5.5, range: "₹3–8 Cr", color: "var(--accent-ev)" },
+        { label: "Homologation & Validation", val: 3.5, range: "₹2–5 Cr", color: "var(--accent-purple)" },
+        { label: "CKD Kit Working Capital", val: 3.5, range: "₹2–5 Cr", color: "var(--accent-ice)" }
+      ]
+    };
+
+    function renderCapexBars(mode) {
+      const rows = capexData[mode];
+      const maxVal = Math.max(...rows.map(r => r.val));
+      document.getElementById("capexBarChart").innerHTML = rows.map(r => `
+        <div class="hbar-row">
+          <div class="hbar-label" title="${r.label}">${r.label}</div>
+          <div class="hbar-track"><div class="hbar-fill" style="width:${Math.round((r.val / maxVal) * 100)}%; background:${r.color};"></div></div>
+          <div class="hbar-val">${r.range}</div>
+        </div>
+      `).join("");
+    }
+
+    document.querySelectorAll("#capexTabs .btn-tab").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#capexTabs .btn-tab").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        renderCapexBars(btn.dataset.capex);
+      });
+    });
+
     function renderDemandChart() {
       const data = [
         { year: "2025", val: 1.32 },
@@ -830,7 +1207,7 @@
       }).join("");
 
       const dots = pts.map(p => `
-        <circle cx="${p.x}" cy="${p.y}" r="5" fill="#10b981" stroke="#0b1020" stroke-width="2" />
+        <circle cx="${p.x}" cy="${p.y}" r="5" fill="#0F766E" stroke="#0b1020" stroke-width="2" />
         <text x="${p.x}" y="${p.y - 10}" fill="#1F1E1D" font-size="11" font-weight="600" text-anchor="middle">$${p.val.toFixed(2)}B</text>
         <text x="${p.x}" y="${h - 10}" fill="#6B665F" font-size="11" text-anchor="middle">${p.year}</text>
       `).join("");
@@ -839,13 +1216,13 @@
         <svg class="line-svg" viewBox="0 0 ${w} ${h}" preserveAspectRatio="xMidYMid meet">
           <defs>
             <linearGradient id="evGrad" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stop-color="#10b981" stop-opacity="0.35" />
-              <stop offset="100%" stop-color="#10b981" stop-opacity="0.0" />
+              <stop offset="0%" stop-color="#0F766E" stop-opacity="0.35" />
+              <stop offset="100%" stop-color="#0F766E" stop-opacity="0.0" />
             </linearGradient>
           </defs>
           ${yTicks}
           <path d="${areaPath}" fill="url(#evGrad)" />
-          <path d="${linePath}" fill="none" stroke="#10b981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="${linePath}" fill="none" stroke="#0F766E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
           ${dots}
         </svg>
       `;
@@ -899,7 +1276,82 @@
 
     renderTable();
     renderSpecBars("payload");
+    renderCapexBars("presop");
+    function renderSCurveChart() {
+      const years = ["2018", "2020", "2022", "2024", "2026", "2028", "2030", "2032", "2034", "2036", "2038", "2040"];
+      const evCurve =   [2, 5, 15, 38, 61, 74, 82, 87, 90, 92, 93, 94];
+      const autoCurve = [0.05, 0.1, 0.2, 0.4, 0.8, 1.8, 4.0, 7.0, 10.0, 12.5, 18.0, 25.0];
+
+      const w = 780, h = 280, padL = 52, padR = 26, padT = 26, padB = 38;
+      const plotW = w - padL - padR, plotH = h - padT - padB;
+      const maxY = 100;
+
+      const toPts = (arr) => arr.map((v, i) => ({
+        year: years[i],
+        val: v,
+        x: padL + (i / (years.length - 1)) * plotW,
+        y: padT + (1 - v / maxY) * plotH
+      }));
+
+      const evPts = toPts(evCurve);
+      const autoPts = toPts(autoCurve);
+
+      const makePath = (pts) => pts.map((p, i) => `${i === 0 ? 'M' : 'L'} ${p.x.toFixed(1)} ${p.y.toFixed(1)}`).join(" ");
+
+      const yTicks = [0, 25, 50, 75, 100].map(v => {
+        const y = padT + (1 - v / maxY) * plotH;
+        return `<line x1="${padL}" y1="${y}" x2="${w - padR}" y2="${y}" stroke="#EAE5DC" />
+                <text x="${padL - 8}" y="${y + 4}" fill="#6B665F" font-size="11" text-anchor="end">${v}%</text>`;
+      }).join("");
+
+      const xLabels = evPts.map(p => `<text x="${p.x}" y="${h - 10}" fill="#6B665F" font-size="11" text-anchor="middle">${p.year}</text>`).join("");
+
+      const nowX = evPts[4].x; // 2026 marker
+      const nowLine = `<line x1="${nowX}" y1="${padT}" x2="${nowX}" y2="${padT + plotH}" stroke="rgba(255,255,255,0.25)" stroke-dasharray="4 4" />
+                       <text x="${nowX + 5}" y="${padT + 12}" fill="#1F1E1D" font-size="10" font-weight="600">2026 (Today)</text>`;
+
+      const evDots = evPts.map((p, i) => `
+        <circle cx="${p.x}" cy="${p.y}" r="${i === 4 ? 6 : 4}" fill="#0F766E" stroke="#0b1020" stroke-width="2" />
+        ${i === 4 || i === 6 || i === 9 ? `<text x="${p.x}" y="${p.y - 9}" fill="#0F766E" font-size="10.5" font-weight="700" text-anchor="middle">${p.val}%</text>` : ''}
+      `).join("");
+
+      const autoDots = autoPts.map((p, i) => `
+        <circle cx="${p.x}" cy="${p.y}" r="${i === 4 ? 6 : 4}" fill="#D97757" stroke="#0b1020" stroke-width="2" />
+        ${i === 4 || i === 9 || i === 11 ? `<text x="${p.x}" y="${p.y - 9}" fill="#B85A3A" font-size="10.5" font-weight="700" text-anchor="middle">${p.val}%</text>` : ''}
+      `).join("");
+
+      document.getElementById("sCurveChart").innerHTML = `
+        <svg class="line-svg" viewBox="0 0 ${w} ${h}" preserveAspectRatio="xMidYMid meet">
+          ${yTicks}
+          ${xLabels}
+          ${nowLine}
+          <path d="${makePath(evPts)}" fill="none" stroke="#0F766E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="${makePath(autoPts)}" fill="none" stroke="#D97757" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+          ${evDots}
+          ${autoDots}
+        </svg>
+      `;
+    }
+    renderSCurveChart();
     renderDemandChart();
+    function renderBomBars() {
+      const bom = [
+        { label: "LFP Battery + BMS", val: 1.43, range: "₹1.30–1.55 L", color: "var(--accent-ev)" },
+        { label: "Chassis & Cargo Box", val: 0.58, range: "₹0.50–0.65 L", color: "var(--accent-blue)" },
+        { label: "Motor, MCU & Axle", val: 0.50, range: "₹0.45–0.55 L", color: "var(--accent-purple)" },
+        { label: "Brakes, Tyres & Trim", val: 0.40, range: "₹0.35–0.45 L", color: "var(--accent-ice)" },
+        { label: "Charger, HV & IoT", val: 0.29, range: "₹0.25–0.32 L", color: "var(--accent-blue)" }
+      ];
+      const maxVal = Math.max(...bom.map(b => b.val));
+      document.getElementById("bomBarChart").innerHTML = bom.map(b => `
+        <div class="hbar-row">
+          <div class="hbar-label">${b.label}</div>
+          <div class="hbar-track"><div class="hbar-fill" style="width:${Math.round((b.val / maxVal) * 100)}%; background:${b.color};"></div></div>
+          <div class="hbar-val">${b.range}</div>
+        </div>
+      `).join("");
+    }
+    renderBomBars();
     renderAgeBars();
     updateTco();
   </script>
